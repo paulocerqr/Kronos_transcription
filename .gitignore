@@ -20,4 +20,5 @@ kronos-backend/src/exemplos/*.mp4
 
 # Tooling output
 coverage/
+kronos-frontend/kronos-front.zip
 *-audit.json
