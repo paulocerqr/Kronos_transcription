@@ -1,0 +1,5621 @@
+{
+  "id": "791588a2-942b-4de9-bba2-eb3e756d7d2f",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "pt",
+  "status": "completed",
+  "audio_url": "https://cdn.assemblyai.com/upload/2003d249-fcfc-4daf-8172-7fac502b4fc8",
+  "text": "Acha que eu prejudico você? Acho, tá me prejudicando. Essa é a última coisa que eu quero na vida. Eu sei que você não quer fazer isso, mas é exatamente o que tá fazendo. Não liga pro que as pessoas pensam. Não te incomoda que as pessoas fiquem fazendo piadinhas de você e eu vou estar incluído nisso. Acha que isso está certo? Você acha? É, você não vai acreditar. Mas você cabia aqui. Eu segurava você e dizia para sua mãe, esse menino vai ser o melhor menino do mundo. Esse menino vai ser melhor do que. Qualquer um que conhecemos. E você cresceu bom, maravilhoso. Foi muito legal ver você crescer, foi um privilégio. Aí chegou a hora de você ser. Adulto e conquistar o mundo, e conquistou. Mas em algum ponto desse percurso, você mudou. Você deixou de ser você. Agora deixa as pessoas botarem o dedo na sua cara e dizendo que você não é bom. E quando fica difícil, você procura alguma coisa pra culpar, como uma sombra. Eu vou dizer uma coisa que você já sabe. O mundo não é um grande arco-íris. É um lugar sujo, é um lugar cruel, que não quer saber o quanto você é durão. Vai botar você de joelhos e você vai ficar de joelhos para sempre se você deixar. Você, eu, ninguém vai bater tão duro como a vida. Mas não se trata de bater duro. Se trata de quanto você aguenta apanhar e seguir em frente. O quanto você é capaz de aguentar e continuar tentando. É assim que se consegue vencer. Agora, se você sabe o seu valor, então vá atrás do que você merece. Mas tem que ter disposição pra apanhar. E nada de apontar dedos, dizer que você não consegue por causa dele ou dela ou de quem seja. Só covardes fazem isso e você não é covarde. Você é melhor do que isso. Eu sempre vou amar você acima de tudo. Aconteça o que acontecer. Você é meu filho, é meu sangue. Você é a melhor coisa da minha vida. Mas se você não acreditar em você mesmo, nunca vai ter uma vida. Não esqueça de visitar a sua mãe.",
+  "words": [
+    {
+      "text": "Acha",
+      "start": 8,
+      "end": 648,
+      "confidence": 0.51708984,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 648,
+      "end": 768,
+      "confidence": 0.8071289,
+      "speaker": "A"
+    },
+    {
+      "text": "eu",
+      "start": 768,
+      "end": 848,
+      "confidence": 0.54589844,
+      "speaker": "A"
+    },
+    {
+      "text": "prejudico",
+      "start": 848,
+      "end": 1228,
+      "confidence": 0.83569336,
+      "speaker": "A"
+    },
+    {
+      "text": "você?",
+      "start": 1228,
+      "end": 1848,
+      "confidence": 0.899,
+      "speaker": "A"
+    },
+    {
+      "text": "Acho,",
+      "start": 1848,
+      "end": 2288,
+      "confidence": 0.564,
+      "speaker": "B"
+    },
+    {
+      "text": "tá",
+      "start": 2288,
+      "end": 2348,
+      "confidence": 0.25583395,
+      "speaker": "B"
+    },
+    {
+      "text": "me",
+      "start": 2348,
+      "end": 2448,
+      "confidence": 0.8901367,
+      "speaker": "B"
+    },
+    {
+      "text": "prejudicando.",
+      "start": 2448,
+      "end": 3488,
+      "confidence": 0.722,
+      "speaker": "B"
+    },
+    {
+      "text": "Essa",
+      "start": 3488,
+      "end": 4028,
+      "confidence": 0.49926758,
+      "speaker": "C"
+    },
+    {
+      "text": "é",
+      "start": 4028,
+      "end": 4108,
+      "confidence": 0.8779297,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 4108,
+      "end": 4188,
+      "confidence": 0.9838867,
+      "speaker": "C"
+    },
+    {
+      "text": "última",
+      "start": 4188,
+      "end": 4308,
+      "confidence": 0.83496094,
+      "speaker": "C"
+    },
+    {
+      "text": "coisa",
+      "start": 4308,
+      "end": 4608,
+      "confidence": 0.89990234,
+      "speaker": "C"
+    },
+    {
+      "text": "que",
+      "start": 4608,
+      "end": 4748,
+      "confidence": 0.8183594,
+      "speaker": "C"
+    },
+    {
+      "text": "eu",
+      "start": 4748,
+      "end": 4868,
+      "confidence": 0.8857422,
+      "speaker": "C"
+    },
+    {
+      "text": "quero",
+      "start": 4868,
+      "end": 5068,
+      "confidence": 0.80078125,
+      "speaker": "C"
+    },
+    {
+      "text": "na",
+      "start": 5068,
+      "end": 5228,
+      "confidence": 0.89453125,
+      "speaker": "C"
+    },
+    {
+      "text": "vida.",
+      "start": 5228,
+      "end": 5668,
+      "confidence": 0.902,
+      "speaker": "C"
+    },
+    {
+      "text": "Eu",
+      "start": 5668,
+      "end": 5848,
+      "confidence": 0.89404297,
+      "speaker": "B"
+    },
+    {
+      "text": "sei",
+      "start": 5848,
+      "end": 6028,
+      "confidence": 0.80078125,
+      "speaker": "B"
+    },
+    {
+      "text": "que",
+      "start": 6028,
+      "end": 6168,
+      "confidence": 0.80029297,
+      "speaker": "B"
+    },
+    {
+      "text": "você",
+      "start": 6168,
+      "end": 6348,
+      "confidence": 0.9008789,
+      "speaker": "B"
+    },
+    {
+      "text": "não",
+      "start": 6348,
+      "end": 6468,
+      "confidence": 0.90283203,
+      "speaker": "B"
+    },
+    {
+      "text": "quer",
+      "start": 6468,
+      "end": 6628,
+      "confidence": 0.8154297,
+      "speaker": "B"
+    },
+    {
+      "text": "fazer",
+      "start": 6628,
+      "end": 6868,
+      "confidence": 0.82128906,
+      "speaker": "B"
+    },
+    {
+      "text": "isso,",
+      "start": 6868,
+      "end": 7168,
+      "confidence": 0.795,
+      "speaker": "B"
+    },
+    {
+      "text": "mas",
+      "start": 7168,
+      "end": 7308,
+      "confidence": 0.87109375,
+      "speaker": "B"
+    },
+    {
+      "text": "é",
+      "start": 7308,
+      "end": 7408,
+      "confidence": 0.9042969,
+      "speaker": "B"
+    },
+    {
+      "text": "exatamente",
+      "start": 7408,
+      "end": 7948,
+      "confidence": 0.7993164,
+      "speaker": "B"
+    },
+    {
+      "text": "o",
+      "start": 7948,
+      "end": 8168,
+      "confidence": 0.9716797,
+      "speaker": "B"
+    },
+    {
+      "text": "que",
+      "start": 8168,
+      "end": 8188,
+      "confidence": 0.80615234,
+      "speaker": "B"
+    },
+    {
+      "text": "tá",
+      "start": 8188,
+      "end": 8328,
+      "confidence": 0.35432944,
+      "speaker": "B"
+    },
+    {
+      "text": "fazendo.",
+      "start": 8328,
+      "end": 9228,
+      "confidence": 0.668,
+      "speaker": "B"
+    },
+    {
+      "text": "Não",
+      "start": 9228,
+      "end": 9348,
+      "confidence": 0.84277344,
+      "speaker": "B"
+    },
+    {
+      "text": "liga",
+      "start": 9348,
+      "end": 9528,
+      "confidence": 0.89697266,
+      "speaker": "B"
+    },
+    {
+      "text": "pro",
+      "start": 9528,
+      "end": 9688,
+      "confidence": 0.4489746,
+      "speaker": "B"
+    },
+    {
+      "text": "que",
+      "start": 9688,
+      "end": 9708,
+      "confidence": 0.8125,
+      "speaker": "B"
+    },
+    {
+      "text": "as",
+      "start": 9708,
+      "end": 9868,
+      "confidence": 0.88623047,
+      "speaker": "B"
+    },
+    {
+      "text": "pessoas",
+      "start": 9868,
+      "end": 10108,
+      "confidence": 0.80078125,
+      "speaker": "B"
+    },
+    {
+      "text": "pensam.",
+      "start": 10108,
+      "end": 11008,
+      "confidence": 0.835,
+      "speaker": "B"
+    },
+    {
+      "text": "Não",
+      "start": 11008,
+      "end": 11088,
+      "confidence": 0.85791016,
+      "speaker": "B"
+    },
+    {
+      "text": "te",
+      "start": 11088,
+      "end": 11208,
+      "confidence": 0.54089355,
+      "speaker": "B"
+    },
+    {
+      "text": "incomoda",
+      "start": 11208,
+      "end": 11548,
+      "confidence": 0.9169922,
+      "speaker": "B"
+    },
+    {
+      "text": "que",
+      "start": 11548,
+      "end": 11628,
+      "confidence": 0.7631836,
+      "speaker": "B"
+    },
+    {
+      "text": "as",
+      "start": 11628,
+      "end": 11768,
+      "confidence": 0.8847656,
+      "speaker": "B"
+    },
+    {
+      "text": "pessoas",
+      "start": 11768,
+      "end": 11968,
+      "confidence": 0.7841797,
+      "speaker": "B"
+    },
+    {
+      "text": "fiquem",
+      "start": 11968,
+      "end": 12228,
+      "confidence": 0.8933919,
+      "speaker": "B"
+    },
+    {
+      "text": "fazendo",
+      "start": 12228,
+      "end": 12568,
+      "confidence": 0.6611328,
+      "speaker": "B"
+    },
+    {
+      "text": "piadinhas",
+      "start": 12568,
+      "end": 13348,
+      "confidence": 0.91292316,
+      "speaker": "B"
+    },
+    {
+      "text": "de",
+      "start": 13348,
+      "end": 13548,
+      "confidence": 0.90283203,
+      "speaker": "B"
+    },
+    {
+      "text": "você",
+      "start": 13548,
+      "end": 13888,
+      "confidence": 0.93408203,
+      "speaker": "B"
+    },
+    {
+      "text": "e",
+      "start": 13888,
+      "end": 14228,
+      "confidence": 0.4104004,
+      "speaker": "B"
+    },
+    {
+      "text": "eu",
+      "start": 14228,
+      "end": 14328,
+      "confidence": 0.9033203,
+      "speaker": "B"
+    },
+    {
+      "text": "vou",
+      "start": 14328,
+      "end": 14448,
+      "confidence": 0.9165039,
+      "speaker": "B"
+    },
+    {
+      "text": "estar",
+      "start": 14448,
+      "end": 14568,
+      "confidence": 0.8408203,
+      "speaker": "B"
+    },
+    {
+      "text": "incluído",
+      "start": 14568,
+      "end": 15108,
+      "confidence": 0.92700195,
+      "speaker": "B"
+    },
+    {
+      "text": "nisso.",
+      "start": 15108,
+      "end": 15808,
+      "confidence": 0.834,
+      "speaker": "B"
+    },
+    {
+      "text": "Acha",
+      "start": 15808,
+      "end": 15968,
+      "confidence": 0.85913086,
+      "speaker": "B"
+    },
+    {
+      "text": "que",
+      "start": 15968,
+      "end": 16088,
+      "confidence": 0.7993164,
+      "speaker": "B"
+    },
+    {
+      "text": "isso",
+      "start": 16088,
+      "end": 16228,
+      "confidence": 0.8432617,
+      "speaker": "B"
+    },
+    {
+      "text": "está",
+      "start": 16228,
+      "end": 16388,
+      "confidence": 0.515625,
+      "speaker": "B"
+    },
+    {
+      "text": "certo?",
+      "start": 16388,
+      "end": 17948,
+      "confidence": 0.901,
+      "speaker": "B"
+    },
+    {
+      "text": "Você",
+      "start": 17948,
+      "end": 18168,
+      "confidence": 0.9140625,
+      "speaker": "B"
+    },
+    {
+      "text": "acha?",
+      "start": 18168,
+      "end": 21148,
+      "confidence": 0.87,
+      "speaker": "B"
+    },
+    {
+      "text": "É,",
+      "start": 21148,
+      "end": 24148,
+      "confidence": 0.501,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 24868,
+      "end": 25268,
+      "confidence": 0.921875,
+      "speaker": "C"
+    },
+    {
+      "text": "não",
+      "start": 25268,
+      "end": 25388,
+      "confidence": 0.8955078,
+      "speaker": "C"
+    },
+    {
+      "text": "vai",
+      "start": 25388,
+      "end": 25528,
+      "confidence": 0.9135742,
+      "speaker": "C"
+    },
+    {
+      "text": "acreditar.",
+      "start": 25528,
+      "end": 27268,
+      "confidence": 0.788,
+      "speaker": "C"
+    },
+    {
+      "text": "Mas",
+      "start": 27268,
+      "end": 27768,
+      "confidence": 0.93652344,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 27768,
+      "end": 28028,
+      "confidence": 0.9291992,
+      "speaker": "A"
+    },
+    {
+      "text": "cabia",
+      "start": 28028,
+      "end": 28448,
+      "confidence": 0.9313965,
+      "speaker": "A"
+    },
+    {
+      "text": "aqui.",
+      "start": 28448,
+      "end": 29048,
+      "confidence": 0.816,
+      "speaker": "A"
+    },
+    {
+      "text": "Eu",
+      "start": 30029,
+      "end": 30209,
+      "confidence": 0.66064453,
+      "speaker": "A"
+    },
+    {
+      "text": "segurava",
+      "start": 30209,
+      "end": 30529,
+      "confidence": 0.69970703,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 30529,
+      "end": 30929,
+      "confidence": 0.8959961,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 30929,
+      "end": 31309,
+      "confidence": 0.8881836,
+      "speaker": "A"
+    },
+    {
+      "text": "dizia",
+      "start": 31309,
+      "end": 31569,
+      "confidence": 0.91918945,
+      "speaker": "A"
+    },
+    {
+      "text": "para",
+      "start": 31569,
+      "end": 31729,
+      "confidence": 0.5415039,
+      "speaker": "A"
+    },
+    {
+      "text": "sua",
+      "start": 31729,
+      "end": 31889,
+      "confidence": 0.66552734,
+      "speaker": "A"
+    },
+    {
+      "text": "mãe,",
+      "start": 31889,
+      "end": 32549,
+      "confidence": 0.619,
+      "speaker": "A"
+    },
+    {
+      "text": "esse",
+      "start": 32549,
+      "end": 32669,
+      "confidence": 0.29858398,
+      "speaker": "A"
+    },
+    {
+      "text": "menino",
+      "start": 32669,
+      "end": 32929,
+      "confidence": 0.92944336,
+      "speaker": "A"
+    },
+    {
+      "text": "vai",
+      "start": 32929,
+      "end": 33089,
+      "confidence": 0.89697266,
+      "speaker": "A"
+    },
+    {
+      "text": "ser",
+      "start": 33089,
+      "end": 33229,
+      "confidence": 0.90478516,
+      "speaker": "A"
+    },
+    {
+      "text": "o",
+      "start": 33229,
+      "end": 33329,
+      "confidence": 0.98046875,
+      "speaker": "A"
+    },
+    {
+      "text": "melhor",
+      "start": 33329,
+      "end": 33569,
+      "confidence": 0.85595703,
+      "speaker": "A"
+    },
+    {
+      "text": "menino",
+      "start": 33569,
+      "end": 33869,
+      "confidence": 0.84521484,
+      "speaker": "A"
+    },
+    {
+      "text": "do",
+      "start": 33869,
+      "end": 34089,
+      "confidence": 0.89697266,
+      "speaker": "A"
+    },
+    {
+      "text": "mundo.",
+      "start": 34089,
+      "end": 35069,
+      "confidence": 0.704,
+      "speaker": "A"
+    },
+    {
+      "text": "Esse",
+      "start": 35069,
+      "end": 35269,
+      "confidence": 0.7949219,
+      "speaker": "A"
+    },
+    {
+      "text": "menino",
+      "start": 35269,
+      "end": 35549,
+      "confidence": 0.9277344,
+      "speaker": "A"
+    },
+    {
+      "text": "vai",
+      "start": 35549,
+      "end": 35729,
+      "confidence": 0.89453125,
+      "speaker": "A"
+    },
+    {
+      "text": "ser",
+      "start": 35729,
+      "end": 35869,
+      "confidence": 0.91552734,
+      "speaker": "A"
+    },
+    {
+      "text": "melhor",
+      "start": 35869,
+      "end": 36209,
+      "confidence": 0.8203125,
+      "speaker": "A"
+    },
+    {
+      "text": "do",
+      "start": 36209,
+      "end": 36369,
+      "confidence": 0.7734375,
+      "speaker": "A"
+    },
+    {
+      "text": "que.",
+      "start": 36369,
+      "end": 36449,
+      "confidence": 0.7944336,
+      "speaker": "A"
+    },
+    {
+      "text": "Qualquer",
+      "start": 36449,
+      "end": 36789,
+      "confidence": 0.83935547,
+      "speaker": "C"
+    },
+    {
+      "text": "um",
+      "start": 36789,
+      "end": 36949,
+      "confidence": 0.8964844,
+      "speaker": "C"
+    },
+    {
+      "text": "que",
+      "start": 36949,
+      "end": 37049,
+      "confidence": 0.8022461,
+      "speaker": "C"
+    },
+    {
+      "text": "conhecemos.",
+      "start": 37049,
+      "end": 38569,
+      "confidence": 0.916,
+      "speaker": "C"
+    },
+    {
+      "text": "E",
+      "start": 38569,
+      "end": 38689,
+      "confidence": 0.98095703,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 38689,
+      "end": 38889,
+      "confidence": 0.9116211,
+      "speaker": "A"
+    },
+    {
+      "text": "cresceu",
+      "start": 38889,
+      "end": 39249,
+      "confidence": 0.9399414,
+      "speaker": "A"
+    },
+    {
+      "text": "bom,",
+      "start": 39249,
+      "end": 39869,
+      "confidence": 0.838,
+      "speaker": "A"
+    },
+    {
+      "text": "maravilhoso.",
+      "start": 39869,
+      "end": 41589,
+      "confidence": 0.845,
+      "speaker": "A"
+    },
+    {
+      "text": "Foi",
+      "start": 41589,
+      "end": 41689,
+      "confidence": 0.87597656,
+      "speaker": "C"
+    },
+    {
+      "text": "muito",
+      "start": 41689,
+      "end": 41869,
+      "confidence": 0.73779297,
+      "speaker": "C"
+    },
+    {
+      "text": "legal",
+      "start": 41869,
+      "end": 42129,
+      "confidence": 0.8095703,
+      "speaker": "C"
+    },
+    {
+      "text": "ver",
+      "start": 42129,
+      "end": 42309,
+      "confidence": 0.7475586,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 42309,
+      "end": 42529,
+      "confidence": 0.9272461,
+      "speaker": "C"
+    },
+    {
+      "text": "crescer,",
+      "start": 42529,
+      "end": 43089,
+      "confidence": 0.798,
+      "speaker": "C"
+    },
+    {
+      "text": "foi",
+      "start": 43089,
+      "end": 43209,
+      "confidence": 0.83154297,
+      "speaker": "C"
+    },
+    {
+      "text": "um",
+      "start": 43209,
+      "end": 43409,
+      "confidence": 0.91259766,
+      "speaker": "C"
+    },
+    {
+      "text": "privilégio.",
+      "start": 43409,
+      "end": 44929,
+      "confidence": 0.96,
+      "speaker": "C"
+    },
+    {
+      "text": "Aí",
+      "start": 44929,
+      "end": 45149,
+      "confidence": 0.88671875,
+      "speaker": "C"
+    },
+    {
+      "text": "chegou",
+      "start": 45149,
+      "end": 45449,
+      "confidence": 0.67578125,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 45449,
+      "end": 45609,
+      "confidence": 0.9921875,
+      "speaker": "C"
+    },
+    {
+      "text": "hora",
+      "start": 45609,
+      "end": 45769,
+      "confidence": 0.79833984,
+      "speaker": "C"
+    },
+    {
+      "text": "de",
+      "start": 45769,
+      "end": 45909,
+      "confidence": 0.9091797,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 45909,
+      "end": 46189,
+      "confidence": 0.9248047,
+      "speaker": "C"
+    },
+    {
+      "text": "ser.",
+      "start": 46189,
+      "end": 46469,
+      "confidence": 0.86621094,
+      "speaker": "C"
+    },
+    {
+      "text": "Adulto",
+      "start": 46469,
+      "end": 47069,
+      "confidence": 0.86572266,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 47069,
+      "end": 47369,
+      "confidence": 0.86816406,
+      "speaker": "A"
+    },
+    {
+      "text": "conquistar",
+      "start": 47369,
+      "end": 47869,
+      "confidence": 0.95491534,
+      "speaker": "A"
+    },
+    {
+      "text": "o",
+      "start": 47869,
+      "end": 48009,
+      "confidence": 0.99072266,
+      "speaker": "A"
+    },
+    {
+      "text": "mundo,",
+      "start": 48009,
+      "end": 48249,
+      "confidence": 0.595,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 48249,
+      "end": 48349,
+      "confidence": 0.9897461,
+      "speaker": "A"
+    },
+    {
+      "text": "conquistou.",
+      "start": 48349,
+      "end": 49349,
+      "confidence": 0.757,
+      "speaker": "A"
+    },
+    {
+      "text": "Mas",
+      "start": 49349,
+      "end": 49549,
+      "confidence": 0.9277344,
+      "speaker": "A"
+    },
+    {
+      "text": "em",
+      "start": 49549,
+      "end": 49649,
+      "confidence": 0.86572266,
+      "speaker": "A"
+    },
+    {
+      "text": "algum",
+      "start": 49649,
+      "end": 49849,
+      "confidence": 0.7871094,
+      "speaker": "A"
+    },
+    {
+      "text": "ponto",
+      "start": 49849,
+      "end": 50189,
+      "confidence": 0.83935547,
+      "speaker": "A"
+    },
+    {
+      "text": "desse",
+      "start": 50189,
+      "end": 50429,
+      "confidence": 0.74072266,
+      "speaker": "A"
+    },
+    {
+      "text": "percurso,",
+      "start": 50429,
+      "end": 51249,
+      "confidence": 0.785,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 51249,
+      "end": 51449,
+      "confidence": 0.93066406,
+      "speaker": "A"
+    },
+    {
+      "text": "mudou.",
+      "start": 51449,
+      "end": 52609,
+      "confidence": 0.942,
+      "speaker": "A"
+    },
+    {
+      "text": "Você",
+      "start": 52609,
+      "end": 52789,
+      "confidence": 0.9086914,
+      "speaker": "A"
+    },
+    {
+      "text": "deixou",
+      "start": 52789,
+      "end": 53109,
+      "confidence": 0.9243164,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 53109,
+      "end": 53249,
+      "confidence": 0.89746094,
+      "speaker": "A"
+    },
+    {
+      "text": "ser",
+      "start": 53249,
+      "end": 53409,
+      "confidence": 0.8955078,
+      "speaker": "A"
+    },
+    {
+      "text": "você.",
+      "start": 53409,
+      "end": 54249,
+      "confidence": 0.888,
+      "speaker": "A"
+    },
+    {
+      "text": "Agora",
+      "start": 54249,
+      "end": 54489,
+      "confidence": 0.90234375,
+      "speaker": "A"
+    },
+    {
+      "text": "deixa",
+      "start": 54489,
+      "end": 54729,
+      "confidence": 0.72509766,
+      "speaker": "A"
+    },
+    {
+      "text": "as",
+      "start": 54729,
+      "end": 54869,
+      "confidence": 0.88671875,
+      "speaker": "A"
+    },
+    {
+      "text": "pessoas",
+      "start": 54869,
+      "end": 55069,
+      "confidence": 0.7817383,
+      "speaker": "A"
+    },
+    {
+      "text": "botarem",
+      "start": 55069,
+      "end": 55409,
+      "confidence": 0.88623047,
+      "speaker": "A"
+    },
+    {
+      "text": "o",
+      "start": 55409,
+      "end": 55549,
+      "confidence": 0.9682617,
+      "speaker": "A"
+    },
+    {
+      "text": "dedo",
+      "start": 55549,
+      "end": 55689,
+      "confidence": 0.86376953,
+      "speaker": "A"
+    },
+    {
+      "text": "na",
+      "start": 55689,
+      "end": 55809,
+      "confidence": 0.8671875,
+      "speaker": "A"
+    },
+    {
+      "text": "sua",
+      "start": 55809,
+      "end": 55969,
+      "confidence": 0.82470703,
+      "speaker": "A"
+    },
+    {
+      "text": "cara",
+      "start": 55969,
+      "end": 56109,
+      "confidence": 0.7675781,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 56109,
+      "end": 56249,
+      "confidence": 0.9560547,
+      "speaker": "A"
+    },
+    {
+      "text": "dizendo",
+      "start": 56249,
+      "end": 56409,
+      "confidence": 0.40063477,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 56409,
+      "end": 56529,
+      "confidence": 0.8100586,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 56529,
+      "end": 56729,
+      "confidence": 0.91748047,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 56729,
+      "end": 56869,
+      "confidence": 0.89941406,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 56869,
+      "end": 56989,
+      "confidence": 0.9140625,
+      "speaker": "A"
+    },
+    {
+      "text": "bom.",
+      "start": 56989,
+      "end": 57369,
+      "confidence": 0.943,
+      "speaker": "A"
+    },
+    {
+      "text": "E",
+      "start": 57907,
+      "end": 58087,
+      "confidence": 0.67041016,
+      "speaker": "A"
+    },
+    {
+      "text": "quando",
+      "start": 58087,
+      "end": 58247,
+      "confidence": 0.58154297,
+      "speaker": "A"
+    },
+    {
+      "text": "fica",
+      "start": 58247,
+      "end": 58507,
+      "confidence": 0.6152344,
+      "speaker": "A"
+    },
+    {
+      "text": "difícil,",
+      "start": 58507,
+      "end": 59527,
+      "confidence": 0.803,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 59527,
+      "end": 59747,
+      "confidence": 0.8198242,
+      "speaker": "A"
+    },
+    {
+      "text": "procura",
+      "start": 59747,
+      "end": 60027,
+      "confidence": 0.8725586,
+      "speaker": "A"
+    },
+    {
+      "text": "alguma",
+      "start": 60027,
+      "end": 60227,
+      "confidence": 0.63964844,
+      "speaker": "A"
+    },
+    {
+      "text": "coisa",
+      "start": 60227,
+      "end": 60467,
+      "confidence": 0.9033203,
+      "speaker": "A"
+    },
+    {
+      "text": "pra",
+      "start": 60467,
+      "end": 60627,
+      "confidence": 0.53808594,
+      "speaker": "A"
+    },
+    {
+      "text": "culpar,",
+      "start": 60627,
+      "end": 61567,
+      "confidence": 0.63,
+      "speaker": "A"
+    },
+    {
+      "text": "como",
+      "start": 61567,
+      "end": 61907,
+      "confidence": 0.78808594,
+      "speaker": "A"
+    },
+    {
+      "text": "uma",
+      "start": 61907,
+      "end": 62147,
+      "confidence": 0.8208008,
+      "speaker": "A"
+    },
+    {
+      "text": "sombra.",
+      "start": 62147,
+      "end": 63887,
+      "confidence": 0.886,
+      "speaker": "A"
+    },
+    {
+      "text": "Eu",
+      "start": 63887,
+      "end": 64167,
+      "confidence": 0.6611328,
+      "speaker": "A"
+    },
+    {
+      "text": "vou",
+      "start": 64167,
+      "end": 65527,
+      "confidence": 0.8964844,
+      "speaker": "A"
+    },
+    {
+      "text": "dizer",
+      "start": 65527,
+      "end": 65727,
+      "confidence": 0.79589844,
+      "speaker": "A"
+    },
+    {
+      "text": "uma",
+      "start": 65727,
+      "end": 65887,
+      "confidence": 0.7558594,
+      "speaker": "A"
+    },
+    {
+      "text": "coisa",
+      "start": 65887,
+      "end": 66047,
+      "confidence": 0.90283203,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 66047,
+      "end": 66167,
+      "confidence": 0.80029297,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 66167,
+      "end": 66367,
+      "confidence": 0.9169922,
+      "speaker": "A"
+    },
+    {
+      "text": "já",
+      "start": 66367,
+      "end": 66547,
+      "confidence": 0.92333984,
+      "speaker": "A"
+    },
+    {
+      "text": "sabe.",
+      "start": 66547,
+      "end": 67647,
+      "confidence": 0.782,
+      "speaker": "A"
+    },
+    {
+      "text": "O",
+      "start": 67647,
+      "end": 67847,
+      "confidence": 0.9902344,
+      "speaker": "A"
+    },
+    {
+      "text": "mundo",
+      "start": 67847,
+      "end": 68107,
+      "confidence": 0.75683594,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 68107,
+      "end": 68347,
+      "confidence": 0.9091797,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 68347,
+      "end": 68567,
+      "confidence": 0.90527344,
+      "speaker": "A"
+    },
+    {
+      "text": "um",
+      "start": 68567,
+      "end": 68687,
+      "confidence": 0.91259766,
+      "speaker": "A"
+    },
+    {
+      "text": "grande",
+      "start": 68687,
+      "end": 68987,
+      "confidence": 0.6088867,
+      "speaker": "A"
+    },
+    {
+      "text": "arco-íris.",
+      "start": 68987,
+      "end": 70047,
+      "confidence": 0.887,
+      "speaker": "A"
+    },
+    {
+      "text": "É",
+      "start": 70047,
+      "end": 70127,
+      "confidence": 0.9140625,
+      "speaker": "A"
+    },
+    {
+      "text": "um",
+      "start": 70127,
+      "end": 70207,
+      "confidence": 0.9042969,
+      "speaker": "A"
+    },
+    {
+      "text": "lugar",
+      "start": 70207,
+      "end": 70487,
+      "confidence": 0.8227539,
+      "speaker": "A"
+    },
+    {
+      "text": "sujo,",
+      "start": 70487,
+      "end": 71227,
+      "confidence": 0.908,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 71227,
+      "end": 71287,
+      "confidence": 0.8979492,
+      "speaker": "A"
+    },
+    {
+      "text": "um",
+      "start": 71287,
+      "end": 71387,
+      "confidence": 0.8911133,
+      "speaker": "A"
+    },
+    {
+      "text": "lugar",
+      "start": 71387,
+      "end": 71607,
+      "confidence": 0.8046875,
+      "speaker": "A"
+    },
+    {
+      "text": "cruel,",
+      "start": 71607,
+      "end": 72447,
+      "confidence": 0.697,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 72447,
+      "end": 72567,
+      "confidence": 0.77783203,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 72567,
+      "end": 72687,
+      "confidence": 0.8959961,
+      "speaker": "A"
+    },
+    {
+      "text": "quer",
+      "start": 72687,
+      "end": 72847,
+      "confidence": 0.84521484,
+      "speaker": "A"
+    },
+    {
+      "text": "saber",
+      "start": 72847,
+      "end": 73067,
+      "confidence": 0.78027344,
+      "speaker": "A"
+    },
+    {
+      "text": "o",
+      "start": 73067,
+      "end": 73267,
+      "confidence": 0.9868164,
+      "speaker": "A"
+    },
+    {
+      "text": "quanto",
+      "start": 73267,
+      "end": 73487,
+      "confidence": 0.7885742,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 73487,
+      "end": 73867,
+      "confidence": 0.9404297,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 73867,
+      "end": 74067,
+      "confidence": 0.88720703,
+      "speaker": "A"
+    },
+    {
+      "text": "durão.",
+      "start": 74067,
+      "end": 74547,
+      "confidence": 0.89,
+      "speaker": "A"
+    },
+    {
+      "text": "Vai",
+      "start": 74547,
+      "end": 74667,
+      "confidence": 0.9003906,
+      "speaker": "A"
+    },
+    {
+      "text": "botar",
+      "start": 74667,
+      "end": 74967,
+      "confidence": 0.93725586,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 74967,
+      "end": 75227,
+      "confidence": 0.92578125,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 75227,
+      "end": 75387,
+      "confidence": 0.8955078,
+      "speaker": "A"
+    },
+    {
+      "text": "joelhos",
+      "start": 75387,
+      "end": 75747,
+      "confidence": 0.9514974,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 75747,
+      "end": 75867,
+      "confidence": 0.7763672,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 75867,
+      "end": 76047,
+      "confidence": 0.88720703,
+      "speaker": "A"
+    },
+    {
+      "text": "vai",
+      "start": 76047,
+      "end": 76187,
+      "confidence": 0.9038086,
+      "speaker": "A"
+    },
+    {
+      "text": "ficar",
+      "start": 76187,
+      "end": 76427,
+      "confidence": 0.8149414,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 76427,
+      "end": 76547,
+      "confidence": 0.88378906,
+      "speaker": "A"
+    },
+    {
+      "text": "joelhos",
+      "start": 76547,
+      "end": 76807,
+      "confidence": 0.94873047,
+      "speaker": "A"
+    },
+    {
+      "text": "para",
+      "start": 76807,
+      "end": 76987,
+      "confidence": 0.7680664,
+      "speaker": "A"
+    },
+    {
+      "text": "sempre",
+      "start": 76987,
+      "end": 77227,
+      "confidence": 0.75927734,
+      "speaker": "A"
+    },
+    {
+      "text": "se",
+      "start": 77227,
+      "end": 77367,
+      "confidence": 0.72509766,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 77367,
+      "end": 77527,
+      "confidence": 0.90771484,
+      "speaker": "A"
+    },
+    {
+      "text": "deixar.",
+      "start": 77527,
+      "end": 78447,
+      "confidence": 0.854,
+      "speaker": "A"
+    },
+    {
+      "text": "Você,",
+      "start": 78447,
+      "end": 79087,
+      "confidence": 0.885,
+      "speaker": "A"
+    },
+    {
+      "text": "eu,",
+      "start": 79087,
+      "end": 79567,
+      "confidence": 0.902,
+      "speaker": "A"
+    },
+    {
+      "text": "ninguém",
+      "start": 79567,
+      "end": 79967,
+      "confidence": 0.82177734,
+      "speaker": "A"
+    },
+    {
+      "text": "vai",
+      "start": 79967,
+      "end": 80487,
+      "confidence": 0.5673828,
+      "speaker": "A"
+    },
+    {
+      "text": "bater",
+      "start": 80487,
+      "end": 80767,
+      "confidence": 0.84521484,
+      "speaker": "A"
+    },
+    {
+      "text": "tão",
+      "start": 80767,
+      "end": 81087,
+      "confidence": 0.3324782,
+      "speaker": "A"
+    },
+    {
+      "text": "duro",
+      "start": 81087,
+      "end": 81467,
+      "confidence": 0.90771484,
+      "speaker": "A"
+    },
+    {
+      "text": "como",
+      "start": 81467,
+      "end": 81667,
+      "confidence": 0.7241211,
+      "speaker": "A"
+    },
+    {
+      "text": "a",
+      "start": 81667,
+      "end": 81827,
+      "confidence": 0.99658203,
+      "speaker": "A"
+    },
+    {
+      "text": "vida.",
+      "start": 81827,
+      "end": 82207,
+      "confidence": 0.906,
+      "speaker": "A"
+    },
+    {
+      "text": "Mas",
+      "start": 82510,
+      "end": 82830,
+      "confidence": 0.69091797,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 82830,
+      "end": 82970,
+      "confidence": 0.8979492,
+      "speaker": "A"
+    },
+    {
+      "text": "se",
+      "start": 82970,
+      "end": 83150,
+      "confidence": 0.7705078,
+      "speaker": "A"
+    },
+    {
+      "text": "trata",
+      "start": 83150,
+      "end": 83490,
+      "confidence": 0.58854866,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 83490,
+      "end": 83670,
+      "confidence": 0.9003906,
+      "speaker": "A"
+    },
+    {
+      "text": "bater",
+      "start": 83670,
+      "end": 83930,
+      "confidence": 0.7910156,
+      "speaker": "A"
+    },
+    {
+      "text": "duro.",
+      "start": 83930,
+      "end": 84870,
+      "confidence": 0.683,
+      "speaker": "A"
+    },
+    {
+      "text": "Se",
+      "start": 84870,
+      "end": 85010,
+      "confidence": 0.87109375,
+      "speaker": "A"
+    },
+    {
+      "text": "trata",
+      "start": 85010,
+      "end": 85230,
+      "confidence": 0.5840575,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 85230,
+      "end": 85450,
+      "confidence": 0.8779297,
+      "speaker": "A"
+    },
+    {
+      "text": "quanto",
+      "start": 85450,
+      "end": 85790,
+      "confidence": 0.60595703,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 85790,
+      "end": 86070,
+      "confidence": 0.93652344,
+      "speaker": "A"
+    },
+    {
+      "text": "aguenta",
+      "start": 86070,
+      "end": 86450,
+      "confidence": 0.87158203,
+      "speaker": "A"
+    },
+    {
+      "text": "apanhar",
+      "start": 86450,
+      "end": 86970,
+      "confidence": 0.92252606,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 86970,
+      "end": 87270,
+      "confidence": 0.79785156,
+      "speaker": "A"
+    },
+    {
+      "text": "seguir",
+      "start": 87270,
+      "end": 87610,
+      "confidence": 0.7504883,
+      "speaker": "A"
+    },
+    {
+      "text": "em",
+      "start": 87610,
+      "end": 87830,
+      "confidence": 0.8671875,
+      "speaker": "A"
+    },
+    {
+      "text": "frente.",
+      "start": 87830,
+      "end": 88330,
+      "confidence": 0.604,
+      "speaker": "A"
+    },
+    {
+      "text": "O",
+      "start": 88330,
+      "end": 88490,
+      "confidence": 0.9453125,
+      "speaker": "A"
+    },
+    {
+      "text": "quanto",
+      "start": 88490,
+      "end": 88790,
+      "confidence": 0.8046875,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 88790,
+      "end": 89070,
+      "confidence": 0.91064453,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 89070,
+      "end": 89190,
+      "confidence": 0.8330078,
+      "speaker": "A"
+    },
+    {
+      "text": "capaz",
+      "start": 89190,
+      "end": 89470,
+      "confidence": 0.86621094,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 89470,
+      "end": 89650,
+      "confidence": 0.89941406,
+      "speaker": "A"
+    },
+    {
+      "text": "aguentar",
+      "start": 89650,
+      "end": 90110,
+      "confidence": 0.8955078,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 90110,
+      "end": 90230,
+      "confidence": 0.9819336,
+      "speaker": "A"
+    },
+    {
+      "text": "continuar",
+      "start": 90230,
+      "end": 90650,
+      "confidence": 0.6513672,
+      "speaker": "A"
+    },
+    {
+      "text": "tentando.",
+      "start": 90650,
+      "end": 91810,
+      "confidence": 0.607,
+      "speaker": "A"
+    },
+    {
+      "text": "É",
+      "start": 91810,
+      "end": 91970,
+      "confidence": 0.91552734,
+      "speaker": "A"
+    },
+    {
+      "text": "assim",
+      "start": 91970,
+      "end": 92250,
+      "confidence": 0.7475586,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 92250,
+      "end": 92410,
+      "confidence": 0.8066406,
+      "speaker": "A"
+    },
+    {
+      "text": "se",
+      "start": 92410,
+      "end": 92550,
+      "confidence": 0.85009766,
+      "speaker": "A"
+    },
+    {
+      "text": "consegue",
+      "start": 92550,
+      "end": 92810,
+      "confidence": 0.8466797,
+      "speaker": "A"
+    },
+    {
+      "text": "vencer.",
+      "start": 92810,
+      "end": 94470,
+      "confidence": 0.774,
+      "speaker": "A"
+    },
+    {
+      "text": "Agora,",
+      "start": 94470,
+      "end": 95010,
+      "confidence": 0.688,
+      "speaker": "A"
+    },
+    {
+      "text": "se",
+      "start": 95010,
+      "end": 95050,
+      "confidence": 0.88964844,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 95050,
+      "end": 95270,
+      "confidence": 0.93310547,
+      "speaker": "A"
+    },
+    {
+      "text": "sabe",
+      "start": 95270,
+      "end": 95510,
+      "confidence": 0.86035156,
+      "speaker": "A"
+    },
+    {
+      "text": "o",
+      "start": 95510,
+      "end": 95610,
+      "confidence": 0.89453125,
+      "speaker": "A"
+    },
+    {
+      "text": "seu",
+      "start": 95610,
+      "end": 95710,
+      "confidence": 0.8676758,
+      "speaker": "A"
+    },
+    {
+      "text": "valor,",
+      "start": 95710,
+      "end": 96110,
+      "confidence": 0.857,
+      "speaker": "A"
+    },
+    {
+      "text": "então",
+      "start": 96110,
+      "end": 96270,
+      "confidence": 0.7246094,
+      "speaker": "A"
+    },
+    {
+      "text": "vá",
+      "start": 96270,
+      "end": 96450,
+      "confidence": 0.9213867,
+      "speaker": "A"
+    },
+    {
+      "text": "atrás",
+      "start": 96450,
+      "end": 96730,
+      "confidence": 0.6660156,
+      "speaker": "A"
+    },
+    {
+      "text": "do",
+      "start": 96730,
+      "end": 96850,
+      "confidence": 0.89453125,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 96850,
+      "end": 96910,
+      "confidence": 0.80566406,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 96910,
+      "end": 97150,
+      "confidence": 0.8618164,
+      "speaker": "A"
+    },
+    {
+      "text": "merece.",
+      "start": 97150,
+      "end": 97610,
+      "confidence": 0.717,
+      "speaker": "A"
+    },
+    {
+      "text": "Mas",
+      "start": 97610,
+      "end": 97730,
+      "confidence": 0.93896484,
+      "speaker": "A"
+    },
+    {
+      "text": "tem",
+      "start": 97730,
+      "end": 97870,
+      "confidence": 0.26802063,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 97870,
+      "end": 97970,
+      "confidence": 0.8022461,
+      "speaker": "A"
+    },
+    {
+      "text": "ter",
+      "start": 97970,
+      "end": 98110,
+      "confidence": 0.23495483,
+      "speaker": "A"
+    },
+    {
+      "text": "disposição",
+      "start": 98110,
+      "end": 98650,
+      "confidence": 0.9560547,
+      "speaker": "A"
+    },
+    {
+      "text": "pra",
+      "start": 98650,
+      "end": 98830,
+      "confidence": 0.49047852,
+      "speaker": "A"
+    },
+    {
+      "text": "apanhar.",
+      "start": 98830,
+      "end": 99630,
+      "confidence": 0.786,
+      "speaker": "A"
+    },
+    {
+      "text": "E",
+      "start": 99630,
+      "end": 99810,
+      "confidence": 0.97802734,
+      "speaker": "A"
+    },
+    {
+      "text": "nada",
+      "start": 99810,
+      "end": 100110,
+      "confidence": 0.82421875,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 100110,
+      "end": 100250,
+      "confidence": 0.9003906,
+      "speaker": "A"
+    },
+    {
+      "text": "apontar",
+      "start": 100250,
+      "end": 100630,
+      "confidence": 0.96988934,
+      "speaker": "A"
+    },
+    {
+      "text": "dedos,",
+      "start": 100630,
+      "end": 101110,
+      "confidence": 0.823,
+      "speaker": "A"
+    },
+    {
+      "text": "dizer",
+      "start": 101110,
+      "end": 101310,
+      "confidence": 0.8745117,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 101310,
+      "end": 101430,
+      "confidence": 0.8041992,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 101430,
+      "end": 101650,
+      "confidence": 0.8930664,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 101650,
+      "end": 101810,
+      "confidence": 0.89990234,
+      "speaker": "A"
+    },
+    {
+      "text": "consegue",
+      "start": 101810,
+      "end": 102230,
+      "confidence": 0.81396484,
+      "speaker": "A"
+    },
+    {
+      "text": "por",
+      "start": 102230,
+      "end": 102430,
+      "confidence": 0.85009766,
+      "speaker": "A"
+    },
+    {
+      "text": "causa",
+      "start": 102430,
+      "end": 102690,
+      "confidence": 0.7998047,
+      "speaker": "A"
+    },
+    {
+      "text": "dele",
+      "start": 102690,
+      "end": 103170,
+      "confidence": 0.80908203,
+      "speaker": "A"
+    },
+    {
+      "text": "ou",
+      "start": 103170,
+      "end": 103350,
+      "confidence": 0.49902344,
+      "speaker": "A"
+    },
+    {
+      "text": "dela",
+      "start": 103350,
+      "end": 103730,
+      "confidence": 0.77685547,
+      "speaker": "A"
+    },
+    {
+      "text": "ou",
+      "start": 103730,
+      "end": 103890,
+      "confidence": 0.6147461,
+      "speaker": "A"
+    },
+    {
+      "text": "de",
+      "start": 103890,
+      "end": 104010,
+      "confidence": 0.8989258,
+      "speaker": "A"
+    },
+    {
+      "text": "quem",
+      "start": 104010,
+      "end": 104150,
+      "confidence": 0.8618164,
+      "speaker": "A"
+    },
+    {
+      "text": "seja.",
+      "start": 104150,
+      "end": 105270,
+      "confidence": 0.809,
+      "speaker": "A"
+    },
+    {
+      "text": "Só",
+      "start": 105270,
+      "end": 105430,
+      "confidence": 0.92578125,
+      "speaker": "A"
+    },
+    {
+      "text": "covardes",
+      "start": 105430,
+      "end": 105890,
+      "confidence": 0.92545575,
+      "speaker": "A"
+    },
+    {
+      "text": "fazem",
+      "start": 105890,
+      "end": 106070,
+      "confidence": 0.89941406,
+      "speaker": "A"
+    },
+    {
+      "text": "isso",
+      "start": 106070,
+      "end": 106310,
+      "confidence": 0.87402344,
+      "speaker": "A"
+    },
+    {
+      "text": "e",
+      "start": 106310,
+      "end": 106390,
+      "confidence": 0.8334961,
+      "speaker": "A"
+    },
+    {
+      "text": "você",
+      "start": 106390,
+      "end": 106550,
+      "confidence": 0.92333984,
+      "speaker": "A"
+    },
+    {
+      "text": "não",
+      "start": 106550,
+      "end": 106690,
+      "confidence": 0.90283203,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 106690,
+      "end": 106850,
+      "confidence": 0.8911133,
+      "speaker": "A"
+    },
+    {
+      "text": "covarde.",
+      "start": 106850,
+      "end": 107650,
+      "confidence": 0.81,
+      "speaker": "A"
+    },
+    {
+      "text": "Você",
+      "start": 107650,
+      "end": 107870,
+      "confidence": 0.93066406,
+      "speaker": "A"
+    },
+    {
+      "text": "é",
+      "start": 107870,
+      "end": 108010,
+      "confidence": 0.87109375,
+      "speaker": "A"
+    },
+    {
+      "text": "melhor",
+      "start": 108010,
+      "end": 108270,
+      "confidence": 0.8666992,
+      "speaker": "A"
+    },
+    {
+      "text": "do",
+      "start": 108270,
+      "end": 108450,
+      "confidence": 0.8808594,
+      "speaker": "A"
+    },
+    {
+      "text": "que",
+      "start": 108450,
+      "end": 108550,
+      "confidence": 0.7944336,
+      "speaker": "A"
+    },
+    {
+      "text": "isso.",
+      "start": 108550,
+      "end": 108990,
+      "confidence": 0.819,
+      "speaker": "A"
+    },
+    {
+      "text": "Eu",
+      "start": 116277,
+      "end": 116437,
+      "confidence": 0.5415039,
+      "speaker": "C"
+    },
+    {
+      "text": "sempre",
+      "start": 116437,
+      "end": 116677,
+      "confidence": 0.62109375,
+      "speaker": "C"
+    },
+    {
+      "text": "vou",
+      "start": 116677,
+      "end": 116857,
+      "confidence": 0.8725586,
+      "speaker": "C"
+    },
+    {
+      "text": "amar",
+      "start": 116857,
+      "end": 117037,
+      "confidence": 0.9213867,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 117037,
+      "end": 117337,
+      "confidence": 0.9199219,
+      "speaker": "C"
+    },
+    {
+      "text": "acima",
+      "start": 117337,
+      "end": 117617,
+      "confidence": 0.7841797,
+      "speaker": "C"
+    },
+    {
+      "text": "de",
+      "start": 117617,
+      "end": 117837,
+      "confidence": 0.9038086,
+      "speaker": "C"
+    },
+    {
+      "text": "tudo.",
+      "start": 117837,
+      "end": 119837,
+      "confidence": 0.513,
+      "speaker": "C"
+    },
+    {
+      "text": "Aconteça",
+      "start": 119837,
+      "end": 120237,
+      "confidence": 0.88964844,
+      "speaker": "C"
+    },
+    {
+      "text": "o",
+      "start": 120237,
+      "end": 120317,
+      "confidence": 0.9892578,
+      "speaker": "C"
+    },
+    {
+      "text": "que",
+      "start": 120317,
+      "end": 120357,
+      "confidence": 0.7963867,
+      "speaker": "C"
+    },
+    {
+      "text": "acontecer.",
+      "start": 120357,
+      "end": 121937,
+      "confidence": 0.657,
+      "speaker": "C"
+    },
+    {
+      "text": "Você",
+      "start": 121937,
+      "end": 122217,
+      "confidence": 0.87841797,
+      "speaker": "C"
+    },
+    {
+      "text": "é",
+      "start": 122217,
+      "end": 122317,
+      "confidence": 0.8886719,
+      "speaker": "C"
+    },
+    {
+      "text": "meu",
+      "start": 122317,
+      "end": 122477,
+      "confidence": 0.79785156,
+      "speaker": "C"
+    },
+    {
+      "text": "filho,",
+      "start": 122477,
+      "end": 122877,
+      "confidence": 0.863,
+      "speaker": "C"
+    },
+    {
+      "text": "é",
+      "start": 122877,
+      "end": 122937,
+      "confidence": 0.77001953,
+      "speaker": "C"
+    },
+    {
+      "text": "meu",
+      "start": 122937,
+      "end": 123077,
+      "confidence": 0.8232422,
+      "speaker": "C"
+    },
+    {
+      "text": "sangue.",
+      "start": 123077,
+      "end": 124877,
+      "confidence": 0.821,
+      "speaker": "C"
+    },
+    {
+      "text": "Você",
+      "start": 124877,
+      "end": 125437,
+      "confidence": 0.9121094,
+      "speaker": "C"
+    },
+    {
+      "text": "é",
+      "start": 125437,
+      "end": 125537,
+      "confidence": 0.8666992,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 125537,
+      "end": 125637,
+      "confidence": 0.9824219,
+      "speaker": "C"
+    },
+    {
+      "text": "melhor",
+      "start": 125637,
+      "end": 125777,
+      "confidence": 0.8598633,
+      "speaker": "C"
+    },
+    {
+      "text": "coisa",
+      "start": 125777,
+      "end": 126157,
+      "confidence": 0.91845703,
+      "speaker": "C"
+    },
+    {
+      "text": "da",
+      "start": 126157,
+      "end": 126317,
+      "confidence": 0.91308594,
+      "speaker": "C"
+    },
+    {
+      "text": "minha",
+      "start": 126317,
+      "end": 126477,
+      "confidence": 0.9301758,
+      "speaker": "C"
+    },
+    {
+      "text": "vida.",
+      "start": 126477,
+      "end": 128337,
+      "confidence": 0.92,
+      "speaker": "C"
+    },
+    {
+      "text": "Mas",
+      "start": 128337,
+      "end": 129157,
+      "confidence": 0.92089844,
+      "speaker": "C"
+    },
+    {
+      "text": "se",
+      "start": 129157,
+      "end": 129277,
+      "confidence": 0.82666016,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 129277,
+      "end": 129497,
+      "confidence": 0.91748047,
+      "speaker": "C"
+    },
+    {
+      "text": "não",
+      "start": 129497,
+      "end": 129597,
+      "confidence": 0.88916016,
+      "speaker": "C"
+    },
+    {
+      "text": "acreditar",
+      "start": 129597,
+      "end": 130057,
+      "confidence": 0.9128418,
+      "speaker": "C"
+    },
+    {
+      "text": "em",
+      "start": 130057,
+      "end": 130177,
+      "confidence": 0.88916016,
+      "speaker": "C"
+    },
+    {
+      "text": "você",
+      "start": 130177,
+      "end": 130437,
+      "confidence": 0.8720703,
+      "speaker": "C"
+    },
+    {
+      "text": "mesmo,",
+      "start": 130437,
+      "end": 131497,
+      "confidence": 0.791,
+      "speaker": "C"
+    },
+    {
+      "text": "nunca",
+      "start": 131497,
+      "end": 131757,
+      "confidence": 0.8955078,
+      "speaker": "C"
+    },
+    {
+      "text": "vai",
+      "start": 131757,
+      "end": 131937,
+      "confidence": 0.8979492,
+      "speaker": "C"
+    },
+    {
+      "text": "ter",
+      "start": 131937,
+      "end": 132117,
+      "confidence": 0.23940277,
+      "speaker": "C"
+    },
+    {
+      "text": "uma",
+      "start": 132117,
+      "end": 132277,
+      "confidence": 0.84521484,
+      "speaker": "C"
+    },
+    {
+      "text": "vida.",
+      "start": 132277,
+      "end": 134857,
+      "confidence": 0.909,
+      "speaker": "C"
+    },
+    {
+      "text": "Não",
+      "start": 134857,
+      "end": 137857,
+      "confidence": 0.86865234,
+      "speaker": "C"
+    },
+    {
+      "text": "esqueça",
+      "start": 137977,
+      "end": 138337,
+      "confidence": 0.84887695,
+      "speaker": "C"
+    },
+    {
+      "text": "de",
+      "start": 138337,
+      "end": 138497,
+      "confidence": 0.8955078,
+      "speaker": "C"
+    },
+    {
+      "text": "visitar",
+      "start": 138497,
+      "end": 138857,
+      "confidence": 0.82836914,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 138857,
+      "end": 138957,
+      "confidence": 0.83203125,
+      "speaker": "C"
+    },
+    {
+      "text": "sua",
+      "start": 138957,
+      "end": 139057,
+      "confidence": 0.80029297,
+      "speaker": "C"
+    },
+    {
+      "text": "mãe.",
+      "start": 139057,
+      "end": 139477,
+      "confidence": 0.947,
+      "speaker": "C"
+    }
+  ],
+  "utterances": [
+    {
+      "speaker": "A",
+      "text": "Acha que eu prejudico você?",
+      "confidence": 0.7209621,
+      "start": 8,
+      "end": 1848,
+      "words": [
+        {
+          "text": "Acha",
+          "start": 8,
+          "end": 648,
+          "confidence": 0.51708984,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 648,
+          "end": 768,
+          "confidence": 0.8071289,
+          "speaker": "A"
+        },
+        {
+          "text": "eu",
+          "start": 768,
+          "end": 848,
+          "confidence": 0.54589844,
+          "speaker": "A"
+        },
+        {
+          "text": "prejudico",
+          "start": 848,
+          "end": 1228,
+          "confidence": 0.83569336,
+          "speaker": "A"
+        },
+        {
+          "text": "você?",
+          "start": 1228,
+          "end": 1848,
+          "confidence": 0.899,
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "text": "Acho, tá me prejudicando.",
+      "confidence": 0.60799265,
+      "start": 1848,
+      "end": 3488,
+      "words": [
+        {
+          "text": "Acho,",
+          "start": 1848,
+          "end": 2288,
+          "confidence": 0.564,
+          "speaker": "B"
+        },
+        {
+          "text": "tá",
+          "start": 2288,
+          "end": 2348,
+          "confidence": 0.25583395,
+          "speaker": "B"
+        },
+        {
+          "text": "me",
+          "start": 2348,
+          "end": 2448,
+          "confidence": 0.8901367,
+          "speaker": "B"
+        },
+        {
+          "text": "prejudicando.",
+          "start": 2448,
+          "end": 3488,
+          "confidence": 0.722,
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "Essa é a última coisa que eu quero na vida.",
+      "confidence": 0.8397361,
+      "start": 3488,
+      "end": 5668,
+      "words": [
+        {
+          "text": "Essa",
+          "start": 3488,
+          "end": 4028,
+          "confidence": 0.49926758,
+          "speaker": "C"
+        },
+        {
+          "text": "é",
+          "start": 4028,
+          "end": 4108,
+          "confidence": 0.8779297,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 4108,
+          "end": 4188,
+          "confidence": 0.9838867,
+          "speaker": "C"
+        },
+        {
+          "text": "última",
+          "start": 4188,
+          "end": 4308,
+          "confidence": 0.83496094,
+          "speaker": "C"
+        },
+        {
+          "text": "coisa",
+          "start": 4308,
+          "end": 4608,
+          "confidence": 0.89990234,
+          "speaker": "C"
+        },
+        {
+          "text": "que",
+          "start": 4608,
+          "end": 4748,
+          "confidence": 0.8183594,
+          "speaker": "C"
+        },
+        {
+          "text": "eu",
+          "start": 4748,
+          "end": 4868,
+          "confidence": 0.8857422,
+          "speaker": "C"
+        },
+        {
+          "text": "quero",
+          "start": 4868,
+          "end": 5068,
+          "confidence": 0.80078125,
+          "speaker": "C"
+        },
+        {
+          "text": "na",
+          "start": 5068,
+          "end": 5228,
+          "confidence": 0.89453125,
+          "speaker": "C"
+        },
+        {
+          "text": "vida.",
+          "start": 5228,
+          "end": 5668,
+          "confidence": 0.902,
+          "speaker": "C"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "text": "Eu sei que você não quer fazer isso, mas é exatamente o que tá fazendo. Não liga pro que as pessoas pensam. Não te incomoda que as pessoas fiquem fazendo piadinhas de você e eu vou estar incluído nisso. Acha que isso está certo? Você acha?",
+      "confidence": 0.80902994,
+      "start": 5668,
+      "end": 21148,
+      "words": [
+        {
+          "text": "Eu",
+          "start": 5668,
+          "end": 5848,
+          "confidence": 0.89404297,
+          "speaker": "B"
+        },
+        {
+          "text": "sei",
+          "start": 5848,
+          "end": 6028,
+          "confidence": 0.80078125,
+          "speaker": "B"
+        },
+        {
+          "text": "que",
+          "start": 6028,
+          "end": 6168,
+          "confidence": 0.80029297,
+          "speaker": "B"
+        },
+        {
+          "text": "você",
+          "start": 6168,
+          "end": 6348,
+          "confidence": 0.9008789,
+          "speaker": "B"
+        },
+        {
+          "text": "não",
+          "start": 6348,
+          "end": 6468,
+          "confidence": 0.90283203,
+          "speaker": "B"
+        },
+        {
+          "text": "quer",
+          "start": 6468,
+          "end": 6628,
+          "confidence": 0.8154297,
+          "speaker": "B"
+        },
+        {
+          "text": "fazer",
+          "start": 6628,
+          "end": 6868,
+          "confidence": 0.82128906,
+          "speaker": "B"
+        },
+        {
+          "text": "isso,",
+          "start": 6868,
+          "end": 7168,
+          "confidence": 0.795,
+          "speaker": "B"
+        },
+        {
+          "text": "mas",
+          "start": 7168,
+          "end": 7308,
+          "confidence": 0.87109375,
+          "speaker": "B"
+        },
+        {
+          "text": "é",
+          "start": 7308,
+          "end": 7408,
+          "confidence": 0.9042969,
+          "speaker": "B"
+        },
+        {
+          "text": "exatamente",
+          "start": 7408,
+          "end": 7948,
+          "confidence": 0.7993164,
+          "speaker": "B"
+        },
+        {
+          "text": "o",
+          "start": 7948,
+          "end": 8168,
+          "confidence": 0.9716797,
+          "speaker": "B"
+        },
+        {
+          "text": "que",
+          "start": 8168,
+          "end": 8188,
+          "confidence": 0.80615234,
+          "speaker": "B"
+        },
+        {
+          "text": "tá",
+          "start": 8188,
+          "end": 8328,
+          "confidence": 0.35432944,
+          "speaker": "B"
+        },
+        {
+          "text": "fazendo.",
+          "start": 8328,
+          "end": 9228,
+          "confidence": 0.668,
+          "speaker": "B"
+        },
+        {
+          "text": "Não",
+          "start": 9228,
+          "end": 9348,
+          "confidence": 0.84277344,
+          "speaker": "B"
+        },
+        {
+          "text": "liga",
+          "start": 9348,
+          "end": 9528,
+          "confidence": 0.89697266,
+          "speaker": "B"
+        },
+        {
+          "text": "pro",
+          "start": 9528,
+          "end": 9688,
+          "confidence": 0.4489746,
+          "speaker": "B"
+        },
+        {
+          "text": "que",
+          "start": 9688,
+          "end": 9708,
+          "confidence": 0.8125,
+          "speaker": "B"
+        },
+        {
+          "text": "as",
+          "start": 9708,
+          "end": 9868,
+          "confidence": 0.88623047,
+          "speaker": "B"
+        },
+        {
+          "text": "pessoas",
+          "start": 9868,
+          "end": 10108,
+          "confidence": 0.80078125,
+          "speaker": "B"
+        },
+        {
+          "text": "pensam.",
+          "start": 10108,
+          "end": 11008,
+          "confidence": 0.835,
+          "speaker": "B"
+        },
+        {
+          "text": "Não",
+          "start": 11008,
+          "end": 11088,
+          "confidence": 0.85791016,
+          "speaker": "B"
+        },
+        {
+          "text": "te",
+          "start": 11088,
+          "end": 11208,
+          "confidence": 0.54089355,
+          "speaker": "B"
+        },
+        {
+          "text": "incomoda",
+          "start": 11208,
+          "end": 11548,
+          "confidence": 0.9169922,
+          "speaker": "B"
+        },
+        {
+          "text": "que",
+          "start": 11548,
+          "end": 11628,
+          "confidence": 0.7631836,
+          "speaker": "B"
+        },
+        {
+          "text": "as",
+          "start": 11628,
+          "end": 11768,
+          "confidence": 0.8847656,
+          "speaker": "B"
+        },
+        {
+          "text": "pessoas",
+          "start": 11768,
+          "end": 11968,
+          "confidence": 0.7841797,
+          "speaker": "B"
+        },
+        {
+          "text": "fiquem",
+          "start": 11968,
+          "end": 12228,
+          "confidence": 0.8933919,
+          "speaker": "B"
+        },
+        {
+          "text": "fazendo",
+          "start": 12228,
+          "end": 12568,
+          "confidence": 0.6611328,
+          "speaker": "B"
+        },
+        {
+          "text": "piadinhas",
+          "start": 12568,
+          "end": 13348,
+          "confidence": 0.91292316,
+          "speaker": "B"
+        },
+        {
+          "text": "de",
+          "start": 13348,
+          "end": 13548,
+          "confidence": 0.90283203,
+          "speaker": "B"
+        },
+        {
+          "text": "você",
+          "start": 13548,
+          "end": 13888,
+          "confidence": 0.93408203,
+          "speaker": "B"
+        },
+        {
+          "text": "e",
+          "start": 13888,
+          "end": 14228,
+          "confidence": 0.4104004,
+          "speaker": "B"
+        },
+        {
+          "text": "eu",
+          "start": 14228,
+          "end": 14328,
+          "confidence": 0.9033203,
+          "speaker": "B"
+        },
+        {
+          "text": "vou",
+          "start": 14328,
+          "end": 14448,
+          "confidence": 0.9165039,
+          "speaker": "B"
+        },
+        {
+          "text": "estar",
+          "start": 14448,
+          "end": 14568,
+          "confidence": 0.8408203,
+          "speaker": "B"
+        },
+        {
+          "text": "incluído",
+          "start": 14568,
+          "end": 15108,
+          "confidence": 0.92700195,
+          "speaker": "B"
+        },
+        {
+          "text": "nisso.",
+          "start": 15108,
+          "end": 15808,
+          "confidence": 0.834,
+          "speaker": "B"
+        },
+        {
+          "text": "Acha",
+          "start": 15808,
+          "end": 15968,
+          "confidence": 0.85913086,
+          "speaker": "B"
+        },
+        {
+          "text": "que",
+          "start": 15968,
+          "end": 16088,
+          "confidence": 0.7993164,
+          "speaker": "B"
+        },
+        {
+          "text": "isso",
+          "start": 16088,
+          "end": 16228,
+          "confidence": 0.8432617,
+          "speaker": "B"
+        },
+        {
+          "text": "está",
+          "start": 16228,
+          "end": 16388,
+          "confidence": 0.515625,
+          "speaker": "B"
+        },
+        {
+          "text": "certo?",
+          "start": 16388,
+          "end": 17948,
+          "confidence": 0.901,
+          "speaker": "B"
+        },
+        {
+          "text": "Você",
+          "start": 17948,
+          "end": 18168,
+          "confidence": 0.9140625,
+          "speaker": "B"
+        },
+        {
+          "text": "acha?",
+          "start": 18168,
+          "end": 21148,
+          "confidence": 0.87,
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "É, você não vai acreditar.",
+      "confidence": 0.8039914,
+      "start": 21148,
+      "end": 27268,
+      "words": [
+        {
+          "text": "É,",
+          "start": 21148,
+          "end": 24148,
+          "confidence": 0.501,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 24868,
+          "end": 25268,
+          "confidence": 0.921875,
+          "speaker": "C"
+        },
+        {
+          "text": "não",
+          "start": 25268,
+          "end": 25388,
+          "confidence": 0.8955078,
+          "speaker": "C"
+        },
+        {
+          "text": "vai",
+          "start": 25388,
+          "end": 25528,
+          "confidence": 0.9135742,
+          "speaker": "C"
+        },
+        {
+          "text": "acreditar.",
+          "start": 25528,
+          "end": 27268,
+          "confidence": 0.788,
+          "speaker": "C"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "text": "Mas você cabia aqui. Eu segurava você e dizia para sua mãe, esse menino vai ser o melhor menino do mundo. Esse menino vai ser melhor do que.",
+      "confidence": 0.812006,
+      "start": 27268,
+      "end": 36449,
+      "words": [
+        {
+          "text": "Mas",
+          "start": 27268,
+          "end": 27768,
+          "confidence": 0.93652344,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 27768,
+          "end": 28028,
+          "confidence": 0.9291992,
+          "speaker": "A"
+        },
+        {
+          "text": "cabia",
+          "start": 28028,
+          "end": 28448,
+          "confidence": 0.9313965,
+          "speaker": "A"
+        },
+        {
+          "text": "aqui.",
+          "start": 28448,
+          "end": 29048,
+          "confidence": 0.816,
+          "speaker": "A"
+        },
+        {
+          "text": "Eu",
+          "start": 30029,
+          "end": 30209,
+          "confidence": 0.66064453,
+          "speaker": "A"
+        },
+        {
+          "text": "segurava",
+          "start": 30209,
+          "end": 30529,
+          "confidence": 0.69970703,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 30529,
+          "end": 30929,
+          "confidence": 0.8959961,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 30929,
+          "end": 31309,
+          "confidence": 0.8881836,
+          "speaker": "A"
+        },
+        {
+          "text": "dizia",
+          "start": 31309,
+          "end": 31569,
+          "confidence": 0.91918945,
+          "speaker": "A"
+        },
+        {
+          "text": "para",
+          "start": 31569,
+          "end": 31729,
+          "confidence": 0.5415039,
+          "speaker": "A"
+        },
+        {
+          "text": "sua",
+          "start": 31729,
+          "end": 31889,
+          "confidence": 0.66552734,
+          "speaker": "A"
+        },
+        {
+          "text": "mãe,",
+          "start": 31889,
+          "end": 32549,
+          "confidence": 0.619,
+          "speaker": "A"
+        },
+        {
+          "text": "esse",
+          "start": 32549,
+          "end": 32669,
+          "confidence": 0.29858398,
+          "speaker": "A"
+        },
+        {
+          "text": "menino",
+          "start": 32669,
+          "end": 32929,
+          "confidence": 0.92944336,
+          "speaker": "A"
+        },
+        {
+          "text": "vai",
+          "start": 32929,
+          "end": 33089,
+          "confidence": 0.89697266,
+          "speaker": "A"
+        },
+        {
+          "text": "ser",
+          "start": 33089,
+          "end": 33229,
+          "confidence": 0.90478516,
+          "speaker": "A"
+        },
+        {
+          "text": "o",
+          "start": 33229,
+          "end": 33329,
+          "confidence": 0.98046875,
+          "speaker": "A"
+        },
+        {
+          "text": "melhor",
+          "start": 33329,
+          "end": 33569,
+          "confidence": 0.85595703,
+          "speaker": "A"
+        },
+        {
+          "text": "menino",
+          "start": 33569,
+          "end": 33869,
+          "confidence": 0.84521484,
+          "speaker": "A"
+        },
+        {
+          "text": "do",
+          "start": 33869,
+          "end": 34089,
+          "confidence": 0.89697266,
+          "speaker": "A"
+        },
+        {
+          "text": "mundo.",
+          "start": 34089,
+          "end": 35069,
+          "confidence": 0.704,
+          "speaker": "A"
+        },
+        {
+          "text": "Esse",
+          "start": 35069,
+          "end": 35269,
+          "confidence": 0.7949219,
+          "speaker": "A"
+        },
+        {
+          "text": "menino",
+          "start": 35269,
+          "end": 35549,
+          "confidence": 0.9277344,
+          "speaker": "A"
+        },
+        {
+          "text": "vai",
+          "start": 35549,
+          "end": 35729,
+          "confidence": 0.89453125,
+          "speaker": "A"
+        },
+        {
+          "text": "ser",
+          "start": 35729,
+          "end": 35869,
+          "confidence": 0.91552734,
+          "speaker": "A"
+        },
+        {
+          "text": "melhor",
+          "start": 35869,
+          "end": 36209,
+          "confidence": 0.8203125,
+          "speaker": "A"
+        },
+        {
+          "text": "do",
+          "start": 36209,
+          "end": 36369,
+          "confidence": 0.7734375,
+          "speaker": "A"
+        },
+        {
+          "text": "que.",
+          "start": 36369,
+          "end": 36449,
+          "confidence": 0.7944336,
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "Qualquer um que conhecemos.",
+      "confidence": 0.86352146,
+      "start": 36449,
+      "end": 38569,
+      "words": [
+        {
+          "text": "Qualquer",
+          "start": 36449,
+          "end": 36789,
+          "confidence": 0.83935547,
+          "speaker": "C"
+        },
+        {
+          "text": "um",
+          "start": 36789,
+          "end": 36949,
+          "confidence": 0.8964844,
+          "speaker": "C"
+        },
+        {
+          "text": "que",
+          "start": 36949,
+          "end": 37049,
+          "confidence": 0.8022461,
+          "speaker": "C"
+        },
+        {
+          "text": "conhecemos.",
+          "start": 37049,
+          "end": 38569,
+          "confidence": 0.916,
+          "speaker": "C"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "text": "E você cresceu bom, maravilhoso.",
+      "confidence": 0.9031039,
+      "start": 38569,
+      "end": 41589,
+      "words": [
+        {
+          "text": "E",
+          "start": 38569,
+          "end": 38689,
+          "confidence": 0.98095703,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 38689,
+          "end": 38889,
+          "confidence": 0.9116211,
+          "speaker": "A"
+        },
+        {
+          "text": "cresceu",
+          "start": 38889,
+          "end": 39249,
+          "confidence": 0.9399414,
+          "speaker": "A"
+        },
+        {
+          "text": "bom,",
+          "start": 39249,
+          "end": 39869,
+          "confidence": 0.838,
+          "speaker": "A"
+        },
+        {
+          "text": "maravilhoso.",
+          "start": 39869,
+          "end": 41589,
+          "confidence": 0.845,
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "Foi muito legal ver você crescer, foi um privilégio. Aí chegou a hora de você ser.",
+      "confidence": 0.85334426,
+      "start": 41589,
+      "end": 46469,
+      "words": [
+        {
+          "text": "Foi",
+          "start": 41589,
+          "end": 41689,
+          "confidence": 0.87597656,
+          "speaker": "C"
+        },
+        {
+          "text": "muito",
+          "start": 41689,
+          "end": 41869,
+          "confidence": 0.73779297,
+          "speaker": "C"
+        },
+        {
+          "text": "legal",
+          "start": 41869,
+          "end": 42129,
+          "confidence": 0.8095703,
+          "speaker": "C"
+        },
+        {
+          "text": "ver",
+          "start": 42129,
+          "end": 42309,
+          "confidence": 0.7475586,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 42309,
+          "end": 42529,
+          "confidence": 0.9272461,
+          "speaker": "C"
+        },
+        {
+          "text": "crescer,",
+          "start": 42529,
+          "end": 43089,
+          "confidence": 0.798,
+          "speaker": "C"
+        },
+        {
+          "text": "foi",
+          "start": 43089,
+          "end": 43209,
+          "confidence": 0.83154297,
+          "speaker": "C"
+        },
+        {
+          "text": "um",
+          "start": 43209,
+          "end": 43409,
+          "confidence": 0.91259766,
+          "speaker": "C"
+        },
+        {
+          "text": "privilégio.",
+          "start": 43409,
+          "end": 44929,
+          "confidence": 0.96,
+          "speaker": "C"
+        },
+        {
+          "text": "Aí",
+          "start": 44929,
+          "end": 45149,
+          "confidence": 0.88671875,
+          "speaker": "C"
+        },
+        {
+          "text": "chegou",
+          "start": 45149,
+          "end": 45449,
+          "confidence": 0.67578125,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 45449,
+          "end": 45609,
+          "confidence": 0.9921875,
+          "speaker": "C"
+        },
+        {
+          "text": "hora",
+          "start": 45609,
+          "end": 45769,
+          "confidence": 0.79833984,
+          "speaker": "C"
+        },
+        {
+          "text": "de",
+          "start": 45769,
+          "end": 45909,
+          "confidence": 0.9091797,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 45909,
+          "end": 46189,
+          "confidence": 0.9248047,
+          "speaker": "C"
+        },
+        {
+          "text": "ser.",
+          "start": 46189,
+          "end": 46469,
+          "confidence": 0.86621094,
+          "speaker": "C"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "text": "Adulto e conquistar o mundo, e conquistou. Mas em algum ponto desse percurso, você mudou. Você deixou de ser você. Agora deixa as pessoas botarem o dedo na sua cara e dizendo que você não é bom. E quando fica difícil, você procura alguma coisa pra culpar, como uma sombra. Eu vou dizer uma coisa que você já sabe. O mundo não é um grande arco-íris. É um lugar sujo, é um lugar cruel, que não quer saber o quanto você é durão. Vai botar você de joelhos e você vai ficar de joelhos para sempre se você deixar. Você, eu, ninguém vai bater tão duro como a vida. Mas não se trata de bater duro. Se trata de quanto você aguenta apanhar e seguir em frente. O quanto você é capaz de aguentar e continuar tentando. É assim que se consegue vencer. Agora, se você sabe o seu valor, então vá atrás do que você merece. Mas tem que ter disposição pra apanhar. E nada de apontar dedos, dizer que você não consegue por causa dele ou dela ou de quem seja. Só covardes fazem isso e você não é covarde. Você é melhor do que isso.",
+      "confidence": 0.82452047,
+      "start": 46469,
+      "end": 108990,
+      "words": [
+        {
+          "text": "Adulto",
+          "start": 46469,
+          "end": 47069,
+          "confidence": 0.86572266,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 47069,
+          "end": 47369,
+          "confidence": 0.86816406,
+          "speaker": "A"
+        },
+        {
+          "text": "conquistar",
+          "start": 47369,
+          "end": 47869,
+          "confidence": 0.95491534,
+          "speaker": "A"
+        },
+        {
+          "text": "o",
+          "start": 47869,
+          "end": 48009,
+          "confidence": 0.99072266,
+          "speaker": "A"
+        },
+        {
+          "text": "mundo,",
+          "start": 48009,
+          "end": 48249,
+          "confidence": 0.595,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 48249,
+          "end": 48349,
+          "confidence": 0.9897461,
+          "speaker": "A"
+        },
+        {
+          "text": "conquistou.",
+          "start": 48349,
+          "end": 49349,
+          "confidence": 0.757,
+          "speaker": "A"
+        },
+        {
+          "text": "Mas",
+          "start": 49349,
+          "end": 49549,
+          "confidence": 0.9277344,
+          "speaker": "A"
+        },
+        {
+          "text": "em",
+          "start": 49549,
+          "end": 49649,
+          "confidence": 0.86572266,
+          "speaker": "A"
+        },
+        {
+          "text": "algum",
+          "start": 49649,
+          "end": 49849,
+          "confidence": 0.7871094,
+          "speaker": "A"
+        },
+        {
+          "text": "ponto",
+          "start": 49849,
+          "end": 50189,
+          "confidence": 0.83935547,
+          "speaker": "A"
+        },
+        {
+          "text": "desse",
+          "start": 50189,
+          "end": 50429,
+          "confidence": 0.74072266,
+          "speaker": "A"
+        },
+        {
+          "text": "percurso,",
+          "start": 50429,
+          "end": 51249,
+          "confidence": 0.785,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 51249,
+          "end": 51449,
+          "confidence": 0.93066406,
+          "speaker": "A"
+        },
+        {
+          "text": "mudou.",
+          "start": 51449,
+          "end": 52609,
+          "confidence": 0.942,
+          "speaker": "A"
+        },
+        {
+          "text": "Você",
+          "start": 52609,
+          "end": 52789,
+          "confidence": 0.9086914,
+          "speaker": "A"
+        },
+        {
+          "text": "deixou",
+          "start": 52789,
+          "end": 53109,
+          "confidence": 0.9243164,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 53109,
+          "end": 53249,
+          "confidence": 0.89746094,
+          "speaker": "A"
+        },
+        {
+          "text": "ser",
+          "start": 53249,
+          "end": 53409,
+          "confidence": 0.8955078,
+          "speaker": "A"
+        },
+        {
+          "text": "você.",
+          "start": 53409,
+          "end": 54249,
+          "confidence": 0.888,
+          "speaker": "A"
+        },
+        {
+          "text": "Agora",
+          "start": 54249,
+          "end": 54489,
+          "confidence": 0.90234375,
+          "speaker": "A"
+        },
+        {
+          "text": "deixa",
+          "start": 54489,
+          "end": 54729,
+          "confidence": 0.72509766,
+          "speaker": "A"
+        },
+        {
+          "text": "as",
+          "start": 54729,
+          "end": 54869,
+          "confidence": 0.88671875,
+          "speaker": "A"
+        },
+        {
+          "text": "pessoas",
+          "start": 54869,
+          "end": 55069,
+          "confidence": 0.7817383,
+          "speaker": "A"
+        },
+        {
+          "text": "botarem",
+          "start": 55069,
+          "end": 55409,
+          "confidence": 0.88623047,
+          "speaker": "A"
+        },
+        {
+          "text": "o",
+          "start": 55409,
+          "end": 55549,
+          "confidence": 0.9682617,
+          "speaker": "A"
+        },
+        {
+          "text": "dedo",
+          "start": 55549,
+          "end": 55689,
+          "confidence": 0.86376953,
+          "speaker": "A"
+        },
+        {
+          "text": "na",
+          "start": 55689,
+          "end": 55809,
+          "confidence": 0.8671875,
+          "speaker": "A"
+        },
+        {
+          "text": "sua",
+          "start": 55809,
+          "end": 55969,
+          "confidence": 0.82470703,
+          "speaker": "A"
+        },
+        {
+          "text": "cara",
+          "start": 55969,
+          "end": 56109,
+          "confidence": 0.7675781,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 56109,
+          "end": 56249,
+          "confidence": 0.9560547,
+          "speaker": "A"
+        },
+        {
+          "text": "dizendo",
+          "start": 56249,
+          "end": 56409,
+          "confidence": 0.40063477,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 56409,
+          "end": 56529,
+          "confidence": 0.8100586,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 56529,
+          "end": 56729,
+          "confidence": 0.91748047,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 56729,
+          "end": 56869,
+          "confidence": 0.89941406,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 56869,
+          "end": 56989,
+          "confidence": 0.9140625,
+          "speaker": "A"
+        },
+        {
+          "text": "bom.",
+          "start": 56989,
+          "end": 57369,
+          "confidence": 0.943,
+          "speaker": "A"
+        },
+        {
+          "text": "E",
+          "start": 57907,
+          "end": 58087,
+          "confidence": 0.67041016,
+          "speaker": "A"
+        },
+        {
+          "text": "quando",
+          "start": 58087,
+          "end": 58247,
+          "confidence": 0.58154297,
+          "speaker": "A"
+        },
+        {
+          "text": "fica",
+          "start": 58247,
+          "end": 58507,
+          "confidence": 0.6152344,
+          "speaker": "A"
+        },
+        {
+          "text": "difícil,",
+          "start": 58507,
+          "end": 59527,
+          "confidence": 0.803,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 59527,
+          "end": 59747,
+          "confidence": 0.8198242,
+          "speaker": "A"
+        },
+        {
+          "text": "procura",
+          "start": 59747,
+          "end": 60027,
+          "confidence": 0.8725586,
+          "speaker": "A"
+        },
+        {
+          "text": "alguma",
+          "start": 60027,
+          "end": 60227,
+          "confidence": 0.63964844,
+          "speaker": "A"
+        },
+        {
+          "text": "coisa",
+          "start": 60227,
+          "end": 60467,
+          "confidence": 0.9033203,
+          "speaker": "A"
+        },
+        {
+          "text": "pra",
+          "start": 60467,
+          "end": 60627,
+          "confidence": 0.53808594,
+          "speaker": "A"
+        },
+        {
+          "text": "culpar,",
+          "start": 60627,
+          "end": 61567,
+          "confidence": 0.63,
+          "speaker": "A"
+        },
+        {
+          "text": "como",
+          "start": 61567,
+          "end": 61907,
+          "confidence": 0.78808594,
+          "speaker": "A"
+        },
+        {
+          "text": "uma",
+          "start": 61907,
+          "end": 62147,
+          "confidence": 0.8208008,
+          "speaker": "A"
+        },
+        {
+          "text": "sombra.",
+          "start": 62147,
+          "end": 63887,
+          "confidence": 0.886,
+          "speaker": "A"
+        },
+        {
+          "text": "Eu",
+          "start": 63887,
+          "end": 64167,
+          "confidence": 0.6611328,
+          "speaker": "A"
+        },
+        {
+          "text": "vou",
+          "start": 64167,
+          "end": 65527,
+          "confidence": 0.8964844,
+          "speaker": "A"
+        },
+        {
+          "text": "dizer",
+          "start": 65527,
+          "end": 65727,
+          "confidence": 0.79589844,
+          "speaker": "A"
+        },
+        {
+          "text": "uma",
+          "start": 65727,
+          "end": 65887,
+          "confidence": 0.7558594,
+          "speaker": "A"
+        },
+        {
+          "text": "coisa",
+          "start": 65887,
+          "end": 66047,
+          "confidence": 0.90283203,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 66047,
+          "end": 66167,
+          "confidence": 0.80029297,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 66167,
+          "end": 66367,
+          "confidence": 0.9169922,
+          "speaker": "A"
+        },
+        {
+          "text": "já",
+          "start": 66367,
+          "end": 66547,
+          "confidence": 0.92333984,
+          "speaker": "A"
+        },
+        {
+          "text": "sabe.",
+          "start": 66547,
+          "end": 67647,
+          "confidence": 0.782,
+          "speaker": "A"
+        },
+        {
+          "text": "O",
+          "start": 67647,
+          "end": 67847,
+          "confidence": 0.9902344,
+          "speaker": "A"
+        },
+        {
+          "text": "mundo",
+          "start": 67847,
+          "end": 68107,
+          "confidence": 0.75683594,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 68107,
+          "end": 68347,
+          "confidence": 0.9091797,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 68347,
+          "end": 68567,
+          "confidence": 0.90527344,
+          "speaker": "A"
+        },
+        {
+          "text": "um",
+          "start": 68567,
+          "end": 68687,
+          "confidence": 0.91259766,
+          "speaker": "A"
+        },
+        {
+          "text": "grande",
+          "start": 68687,
+          "end": 68987,
+          "confidence": 0.6088867,
+          "speaker": "A"
+        },
+        {
+          "text": "arco-íris.",
+          "start": 68987,
+          "end": 70047,
+          "confidence": 0.887,
+          "speaker": "A"
+        },
+        {
+          "text": "É",
+          "start": 70047,
+          "end": 70127,
+          "confidence": 0.9140625,
+          "speaker": "A"
+        },
+        {
+          "text": "um",
+          "start": 70127,
+          "end": 70207,
+          "confidence": 0.9042969,
+          "speaker": "A"
+        },
+        {
+          "text": "lugar",
+          "start": 70207,
+          "end": 70487,
+          "confidence": 0.8227539,
+          "speaker": "A"
+        },
+        {
+          "text": "sujo,",
+          "start": 70487,
+          "end": 71227,
+          "confidence": 0.908,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 71227,
+          "end": 71287,
+          "confidence": 0.8979492,
+          "speaker": "A"
+        },
+        {
+          "text": "um",
+          "start": 71287,
+          "end": 71387,
+          "confidence": 0.8911133,
+          "speaker": "A"
+        },
+        {
+          "text": "lugar",
+          "start": 71387,
+          "end": 71607,
+          "confidence": 0.8046875,
+          "speaker": "A"
+        },
+        {
+          "text": "cruel,",
+          "start": 71607,
+          "end": 72447,
+          "confidence": 0.697,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 72447,
+          "end": 72567,
+          "confidence": 0.77783203,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 72567,
+          "end": 72687,
+          "confidence": 0.8959961,
+          "speaker": "A"
+        },
+        {
+          "text": "quer",
+          "start": 72687,
+          "end": 72847,
+          "confidence": 0.84521484,
+          "speaker": "A"
+        },
+        {
+          "text": "saber",
+          "start": 72847,
+          "end": 73067,
+          "confidence": 0.78027344,
+          "speaker": "A"
+        },
+        {
+          "text": "o",
+          "start": 73067,
+          "end": 73267,
+          "confidence": 0.9868164,
+          "speaker": "A"
+        },
+        {
+          "text": "quanto",
+          "start": 73267,
+          "end": 73487,
+          "confidence": 0.7885742,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 73487,
+          "end": 73867,
+          "confidence": 0.9404297,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 73867,
+          "end": 74067,
+          "confidence": 0.88720703,
+          "speaker": "A"
+        },
+        {
+          "text": "durão.",
+          "start": 74067,
+          "end": 74547,
+          "confidence": 0.89,
+          "speaker": "A"
+        },
+        {
+          "text": "Vai",
+          "start": 74547,
+          "end": 74667,
+          "confidence": 0.9003906,
+          "speaker": "A"
+        },
+        {
+          "text": "botar",
+          "start": 74667,
+          "end": 74967,
+          "confidence": 0.93725586,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 74967,
+          "end": 75227,
+          "confidence": 0.92578125,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 75227,
+          "end": 75387,
+          "confidence": 0.8955078,
+          "speaker": "A"
+        },
+        {
+          "text": "joelhos",
+          "start": 75387,
+          "end": 75747,
+          "confidence": 0.9514974,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 75747,
+          "end": 75867,
+          "confidence": 0.7763672,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 75867,
+          "end": 76047,
+          "confidence": 0.88720703,
+          "speaker": "A"
+        },
+        {
+          "text": "vai",
+          "start": 76047,
+          "end": 76187,
+          "confidence": 0.9038086,
+          "speaker": "A"
+        },
+        {
+          "text": "ficar",
+          "start": 76187,
+          "end": 76427,
+          "confidence": 0.8149414,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 76427,
+          "end": 76547,
+          "confidence": 0.88378906,
+          "speaker": "A"
+        },
+        {
+          "text": "joelhos",
+          "start": 76547,
+          "end": 76807,
+          "confidence": 0.94873047,
+          "speaker": "A"
+        },
+        {
+          "text": "para",
+          "start": 76807,
+          "end": 76987,
+          "confidence": 0.7680664,
+          "speaker": "A"
+        },
+        {
+          "text": "sempre",
+          "start": 76987,
+          "end": 77227,
+          "confidence": 0.75927734,
+          "speaker": "A"
+        },
+        {
+          "text": "se",
+          "start": 77227,
+          "end": 77367,
+          "confidence": 0.72509766,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 77367,
+          "end": 77527,
+          "confidence": 0.90771484,
+          "speaker": "A"
+        },
+        {
+          "text": "deixar.",
+          "start": 77527,
+          "end": 78447,
+          "confidence": 0.854,
+          "speaker": "A"
+        },
+        {
+          "text": "Você,",
+          "start": 78447,
+          "end": 79087,
+          "confidence": 0.885,
+          "speaker": "A"
+        },
+        {
+          "text": "eu,",
+          "start": 79087,
+          "end": 79567,
+          "confidence": 0.902,
+          "speaker": "A"
+        },
+        {
+          "text": "ninguém",
+          "start": 79567,
+          "end": 79967,
+          "confidence": 0.82177734,
+          "speaker": "A"
+        },
+        {
+          "text": "vai",
+          "start": 79967,
+          "end": 80487,
+          "confidence": 0.5673828,
+          "speaker": "A"
+        },
+        {
+          "text": "bater",
+          "start": 80487,
+          "end": 80767,
+          "confidence": 0.84521484,
+          "speaker": "A"
+        },
+        {
+          "text": "tão",
+          "start": 80767,
+          "end": 81087,
+          "confidence": 0.3324782,
+          "speaker": "A"
+        },
+        {
+          "text": "duro",
+          "start": 81087,
+          "end": 81467,
+          "confidence": 0.90771484,
+          "speaker": "A"
+        },
+        {
+          "text": "como",
+          "start": 81467,
+          "end": 81667,
+          "confidence": 0.7241211,
+          "speaker": "A"
+        },
+        {
+          "text": "a",
+          "start": 81667,
+          "end": 81827,
+          "confidence": 0.99658203,
+          "speaker": "A"
+        },
+        {
+          "text": "vida.",
+          "start": 81827,
+          "end": 82207,
+          "confidence": 0.906,
+          "speaker": "A"
+        },
+        {
+          "text": "Mas",
+          "start": 82510,
+          "end": 82830,
+          "confidence": 0.69091797,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 82830,
+          "end": 82970,
+          "confidence": 0.8979492,
+          "speaker": "A"
+        },
+        {
+          "text": "se",
+          "start": 82970,
+          "end": 83150,
+          "confidence": 0.7705078,
+          "speaker": "A"
+        },
+        {
+          "text": "trata",
+          "start": 83150,
+          "end": 83490,
+          "confidence": 0.58854866,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 83490,
+          "end": 83670,
+          "confidence": 0.9003906,
+          "speaker": "A"
+        },
+        {
+          "text": "bater",
+          "start": 83670,
+          "end": 83930,
+          "confidence": 0.7910156,
+          "speaker": "A"
+        },
+        {
+          "text": "duro.",
+          "start": 83930,
+          "end": 84870,
+          "confidence": 0.683,
+          "speaker": "A"
+        },
+        {
+          "text": "Se",
+          "start": 84870,
+          "end": 85010,
+          "confidence": 0.87109375,
+          "speaker": "A"
+        },
+        {
+          "text": "trata",
+          "start": 85010,
+          "end": 85230,
+          "confidence": 0.5840575,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 85230,
+          "end": 85450,
+          "confidence": 0.8779297,
+          "speaker": "A"
+        },
+        {
+          "text": "quanto",
+          "start": 85450,
+          "end": 85790,
+          "confidence": 0.60595703,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 85790,
+          "end": 86070,
+          "confidence": 0.93652344,
+          "speaker": "A"
+        },
+        {
+          "text": "aguenta",
+          "start": 86070,
+          "end": 86450,
+          "confidence": 0.87158203,
+          "speaker": "A"
+        },
+        {
+          "text": "apanhar",
+          "start": 86450,
+          "end": 86970,
+          "confidence": 0.92252606,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 86970,
+          "end": 87270,
+          "confidence": 0.79785156,
+          "speaker": "A"
+        },
+        {
+          "text": "seguir",
+          "start": 87270,
+          "end": 87610,
+          "confidence": 0.7504883,
+          "speaker": "A"
+        },
+        {
+          "text": "em",
+          "start": 87610,
+          "end": 87830,
+          "confidence": 0.8671875,
+          "speaker": "A"
+        },
+        {
+          "text": "frente.",
+          "start": 87830,
+          "end": 88330,
+          "confidence": 0.604,
+          "speaker": "A"
+        },
+        {
+          "text": "O",
+          "start": 88330,
+          "end": 88490,
+          "confidence": 0.9453125,
+          "speaker": "A"
+        },
+        {
+          "text": "quanto",
+          "start": 88490,
+          "end": 88790,
+          "confidence": 0.8046875,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 88790,
+          "end": 89070,
+          "confidence": 0.91064453,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 89070,
+          "end": 89190,
+          "confidence": 0.8330078,
+          "speaker": "A"
+        },
+        {
+          "text": "capaz",
+          "start": 89190,
+          "end": 89470,
+          "confidence": 0.86621094,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 89470,
+          "end": 89650,
+          "confidence": 0.89941406,
+          "speaker": "A"
+        },
+        {
+          "text": "aguentar",
+          "start": 89650,
+          "end": 90110,
+          "confidence": 0.8955078,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 90110,
+          "end": 90230,
+          "confidence": 0.9819336,
+          "speaker": "A"
+        },
+        {
+          "text": "continuar",
+          "start": 90230,
+          "end": 90650,
+          "confidence": 0.6513672,
+          "speaker": "A"
+        },
+        {
+          "text": "tentando.",
+          "start": 90650,
+          "end": 91810,
+          "confidence": 0.607,
+          "speaker": "A"
+        },
+        {
+          "text": "É",
+          "start": 91810,
+          "end": 91970,
+          "confidence": 0.91552734,
+          "speaker": "A"
+        },
+        {
+          "text": "assim",
+          "start": 91970,
+          "end": 92250,
+          "confidence": 0.7475586,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 92250,
+          "end": 92410,
+          "confidence": 0.8066406,
+          "speaker": "A"
+        },
+        {
+          "text": "se",
+          "start": 92410,
+          "end": 92550,
+          "confidence": 0.85009766,
+          "speaker": "A"
+        },
+        {
+          "text": "consegue",
+          "start": 92550,
+          "end": 92810,
+          "confidence": 0.8466797,
+          "speaker": "A"
+        },
+        {
+          "text": "vencer.",
+          "start": 92810,
+          "end": 94470,
+          "confidence": 0.774,
+          "speaker": "A"
+        },
+        {
+          "text": "Agora,",
+          "start": 94470,
+          "end": 95010,
+          "confidence": 0.688,
+          "speaker": "A"
+        },
+        {
+          "text": "se",
+          "start": 95010,
+          "end": 95050,
+          "confidence": 0.88964844,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 95050,
+          "end": 95270,
+          "confidence": 0.93310547,
+          "speaker": "A"
+        },
+        {
+          "text": "sabe",
+          "start": 95270,
+          "end": 95510,
+          "confidence": 0.86035156,
+          "speaker": "A"
+        },
+        {
+          "text": "o",
+          "start": 95510,
+          "end": 95610,
+          "confidence": 0.89453125,
+          "speaker": "A"
+        },
+        {
+          "text": "seu",
+          "start": 95610,
+          "end": 95710,
+          "confidence": 0.8676758,
+          "speaker": "A"
+        },
+        {
+          "text": "valor,",
+          "start": 95710,
+          "end": 96110,
+          "confidence": 0.857,
+          "speaker": "A"
+        },
+        {
+          "text": "então",
+          "start": 96110,
+          "end": 96270,
+          "confidence": 0.7246094,
+          "speaker": "A"
+        },
+        {
+          "text": "vá",
+          "start": 96270,
+          "end": 96450,
+          "confidence": 0.9213867,
+          "speaker": "A"
+        },
+        {
+          "text": "atrás",
+          "start": 96450,
+          "end": 96730,
+          "confidence": 0.6660156,
+          "speaker": "A"
+        },
+        {
+          "text": "do",
+          "start": 96730,
+          "end": 96850,
+          "confidence": 0.89453125,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 96850,
+          "end": 96910,
+          "confidence": 0.80566406,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 96910,
+          "end": 97150,
+          "confidence": 0.8618164,
+          "speaker": "A"
+        },
+        {
+          "text": "merece.",
+          "start": 97150,
+          "end": 97610,
+          "confidence": 0.717,
+          "speaker": "A"
+        },
+        {
+          "text": "Mas",
+          "start": 97610,
+          "end": 97730,
+          "confidence": 0.93896484,
+          "speaker": "A"
+        },
+        {
+          "text": "tem",
+          "start": 97730,
+          "end": 97870,
+          "confidence": 0.26802063,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 97870,
+          "end": 97970,
+          "confidence": 0.8022461,
+          "speaker": "A"
+        },
+        {
+          "text": "ter",
+          "start": 97970,
+          "end": 98110,
+          "confidence": 0.23495483,
+          "speaker": "A"
+        },
+        {
+          "text": "disposição",
+          "start": 98110,
+          "end": 98650,
+          "confidence": 0.9560547,
+          "speaker": "A"
+        },
+        {
+          "text": "pra",
+          "start": 98650,
+          "end": 98830,
+          "confidence": 0.49047852,
+          "speaker": "A"
+        },
+        {
+          "text": "apanhar.",
+          "start": 98830,
+          "end": 99630,
+          "confidence": 0.786,
+          "speaker": "A"
+        },
+        {
+          "text": "E",
+          "start": 99630,
+          "end": 99810,
+          "confidence": 0.97802734,
+          "speaker": "A"
+        },
+        {
+          "text": "nada",
+          "start": 99810,
+          "end": 100110,
+          "confidence": 0.82421875,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 100110,
+          "end": 100250,
+          "confidence": 0.9003906,
+          "speaker": "A"
+        },
+        {
+          "text": "apontar",
+          "start": 100250,
+          "end": 100630,
+          "confidence": 0.96988934,
+          "speaker": "A"
+        },
+        {
+          "text": "dedos,",
+          "start": 100630,
+          "end": 101110,
+          "confidence": 0.823,
+          "speaker": "A"
+        },
+        {
+          "text": "dizer",
+          "start": 101110,
+          "end": 101310,
+          "confidence": 0.8745117,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 101310,
+          "end": 101430,
+          "confidence": 0.8041992,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 101430,
+          "end": 101650,
+          "confidence": 0.8930664,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 101650,
+          "end": 101810,
+          "confidence": 0.89990234,
+          "speaker": "A"
+        },
+        {
+          "text": "consegue",
+          "start": 101810,
+          "end": 102230,
+          "confidence": 0.81396484,
+          "speaker": "A"
+        },
+        {
+          "text": "por",
+          "start": 102230,
+          "end": 102430,
+          "confidence": 0.85009766,
+          "speaker": "A"
+        },
+        {
+          "text": "causa",
+          "start": 102430,
+          "end": 102690,
+          "confidence": 0.7998047,
+          "speaker": "A"
+        },
+        {
+          "text": "dele",
+          "start": 102690,
+          "end": 103170,
+          "confidence": 0.80908203,
+          "speaker": "A"
+        },
+        {
+          "text": "ou",
+          "start": 103170,
+          "end": 103350,
+          "confidence": 0.49902344,
+          "speaker": "A"
+        },
+        {
+          "text": "dela",
+          "start": 103350,
+          "end": 103730,
+          "confidence": 0.77685547,
+          "speaker": "A"
+        },
+        {
+          "text": "ou",
+          "start": 103730,
+          "end": 103890,
+          "confidence": 0.6147461,
+          "speaker": "A"
+        },
+        {
+          "text": "de",
+          "start": 103890,
+          "end": 104010,
+          "confidence": 0.8989258,
+          "speaker": "A"
+        },
+        {
+          "text": "quem",
+          "start": 104010,
+          "end": 104150,
+          "confidence": 0.8618164,
+          "speaker": "A"
+        },
+        {
+          "text": "seja.",
+          "start": 104150,
+          "end": 105270,
+          "confidence": 0.809,
+          "speaker": "A"
+        },
+        {
+          "text": "Só",
+          "start": 105270,
+          "end": 105430,
+          "confidence": 0.92578125,
+          "speaker": "A"
+        },
+        {
+          "text": "covardes",
+          "start": 105430,
+          "end": 105890,
+          "confidence": 0.92545575,
+          "speaker": "A"
+        },
+        {
+          "text": "fazem",
+          "start": 105890,
+          "end": 106070,
+          "confidence": 0.89941406,
+          "speaker": "A"
+        },
+        {
+          "text": "isso",
+          "start": 106070,
+          "end": 106310,
+          "confidence": 0.87402344,
+          "speaker": "A"
+        },
+        {
+          "text": "e",
+          "start": 106310,
+          "end": 106390,
+          "confidence": 0.8334961,
+          "speaker": "A"
+        },
+        {
+          "text": "você",
+          "start": 106390,
+          "end": 106550,
+          "confidence": 0.92333984,
+          "speaker": "A"
+        },
+        {
+          "text": "não",
+          "start": 106550,
+          "end": 106690,
+          "confidence": 0.90283203,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 106690,
+          "end": 106850,
+          "confidence": 0.8911133,
+          "speaker": "A"
+        },
+        {
+          "text": "covarde.",
+          "start": 106850,
+          "end": 107650,
+          "confidence": 0.81,
+          "speaker": "A"
+        },
+        {
+          "text": "Você",
+          "start": 107650,
+          "end": 107870,
+          "confidence": 0.93066406,
+          "speaker": "A"
+        },
+        {
+          "text": "é",
+          "start": 107870,
+          "end": 108010,
+          "confidence": 0.87109375,
+          "speaker": "A"
+        },
+        {
+          "text": "melhor",
+          "start": 108010,
+          "end": 108270,
+          "confidence": 0.8666992,
+          "speaker": "A"
+        },
+        {
+          "text": "do",
+          "start": 108270,
+          "end": 108450,
+          "confidence": 0.8808594,
+          "speaker": "A"
+        },
+        {
+          "text": "que",
+          "start": 108450,
+          "end": 108550,
+          "confidence": 0.7944336,
+          "speaker": "A"
+        },
+        {
+          "text": "isso.",
+          "start": 108550,
+          "end": 108990,
+          "confidence": 0.819,
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "Eu sempre vou amar você acima de tudo. Aconteça o que acontecer. Você é meu filho, é meu sangue. Você é a melhor coisa da minha vida. Mas se você não acreditar em você mesmo, nunca vai ter uma vida. Não esqueça de visitar a sua mãe.",
+      "confidence": 0.8379114,
+      "start": 116277,
+      "end": 139477,
+      "words": [
+        {
+          "text": "Eu",
+          "start": 116277,
+          "end": 116437,
+          "confidence": 0.5415039,
+          "speaker": "C"
+        },
+        {
+          "text": "sempre",
+          "start": 116437,
+          "end": 116677,
+          "confidence": 0.62109375,
+          "speaker": "C"
+        },
+        {
+          "text": "vou",
+          "start": 116677,
+          "end": 116857,
+          "confidence": 0.8725586,
+          "speaker": "C"
+        },
+        {
+          "text": "amar",
+          "start": 116857,
+          "end": 117037,
+          "confidence": 0.9213867,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 117037,
+          "end": 117337,
+          "confidence": 0.9199219,
+          "speaker": "C"
+        },
+        {
+          "text": "acima",
+          "start": 117337,
+          "end": 117617,
+          "confidence": 0.7841797,
+          "speaker": "C"
+        },
+        {
+          "text": "de",
+          "start": 117617,
+          "end": 117837,
+          "confidence": 0.9038086,
+          "speaker": "C"
+        },
+        {
+          "text": "tudo.",
+          "start": 117837,
+          "end": 119837,
+          "confidence": 0.513,
+          "speaker": "C"
+        },
+        {
+          "text": "Aconteça",
+          "start": 119837,
+          "end": 120237,
+          "confidence": 0.88964844,
+          "speaker": "C"
+        },
+        {
+          "text": "o",
+          "start": 120237,
+          "end": 120317,
+          "confidence": 0.9892578,
+          "speaker": "C"
+        },
+        {
+          "text": "que",
+          "start": 120317,
+          "end": 120357,
+          "confidence": 0.7963867,
+          "speaker": "C"
+        },
+        {
+          "text": "acontecer.",
+          "start": 120357,
+          "end": 121937,
+          "confidence": 0.657,
+          "speaker": "C"
+        },
+        {
+          "text": "Você",
+          "start": 121937,
+          "end": 122217,
+          "confidence": 0.87841797,
+          "speaker": "C"
+        },
+        {
+          "text": "é",
+          "start": 122217,
+          "end": 122317,
+          "confidence": 0.8886719,
+          "speaker": "C"
+        },
+        {
+          "text": "meu",
+          "start": 122317,
+          "end": 122477,
+          "confidence": 0.79785156,
+          "speaker": "C"
+        },
+        {
+          "text": "filho,",
+          "start": 122477,
+          "end": 122877,
+          "confidence": 0.863,
+          "speaker": "C"
+        },
+        {
+          "text": "é",
+          "start": 122877,
+          "end": 122937,
+          "confidence": 0.77001953,
+          "speaker": "C"
+        },
+        {
+          "text": "meu",
+          "start": 122937,
+          "end": 123077,
+          "confidence": 0.8232422,
+          "speaker": "C"
+        },
+        {
+          "text": "sangue.",
+          "start": 123077,
+          "end": 124877,
+          "confidence": 0.821,
+          "speaker": "C"
+        },
+        {
+          "text": "Você",
+          "start": 124877,
+          "end": 125437,
+          "confidence": 0.9121094,
+          "speaker": "C"
+        },
+        {
+          "text": "é",
+          "start": 125437,
+          "end": 125537,
+          "confidence": 0.8666992,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 125537,
+          "end": 125637,
+          "confidence": 0.9824219,
+          "speaker": "C"
+        },
+        {
+          "text": "melhor",
+          "start": 125637,
+          "end": 125777,
+          "confidence": 0.8598633,
+          "speaker": "C"
+        },
+        {
+          "text": "coisa",
+          "start": 125777,
+          "end": 126157,
+          "confidence": 0.91845703,
+          "speaker": "C"
+        },
+        {
+          "text": "da",
+          "start": 126157,
+          "end": 126317,
+          "confidence": 0.91308594,
+          "speaker": "C"
+        },
+        {
+          "text": "minha",
+          "start": 126317,
+          "end": 126477,
+          "confidence": 0.9301758,
+          "speaker": "C"
+        },
+        {
+          "text": "vida.",
+          "start": 126477,
+          "end": 128337,
+          "confidence": 0.92,
+          "speaker": "C"
+        },
+        {
+          "text": "Mas",
+          "start": 128337,
+          "end": 129157,
+          "confidence": 0.92089844,
+          "speaker": "C"
+        },
+        {
+          "text": "se",
+          "start": 129157,
+          "end": 129277,
+          "confidence": 0.82666016,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 129277,
+          "end": 129497,
+          "confidence": 0.91748047,
+          "speaker": "C"
+        },
+        {
+          "text": "não",
+          "start": 129497,
+          "end": 129597,
+          "confidence": 0.88916016,
+          "speaker": "C"
+        },
+        {
+          "text": "acreditar",
+          "start": 129597,
+          "end": 130057,
+          "confidence": 0.9128418,
+          "speaker": "C"
+        },
+        {
+          "text": "em",
+          "start": 130057,
+          "end": 130177,
+          "confidence": 0.88916016,
+          "speaker": "C"
+        },
+        {
+          "text": "você",
+          "start": 130177,
+          "end": 130437,
+          "confidence": 0.8720703,
+          "speaker": "C"
+        },
+        {
+          "text": "mesmo,",
+          "start": 130437,
+          "end": 131497,
+          "confidence": 0.791,
+          "speaker": "C"
+        },
+        {
+          "text": "nunca",
+          "start": 131497,
+          "end": 131757,
+          "confidence": 0.8955078,
+          "speaker": "C"
+        },
+        {
+          "text": "vai",
+          "start": 131757,
+          "end": 131937,
+          "confidence": 0.8979492,
+          "speaker": "C"
+        },
+        {
+          "text": "ter",
+          "start": 131937,
+          "end": 132117,
+          "confidence": 0.23940277,
+          "speaker": "C"
+        },
+        {
+          "text": "uma",
+          "start": 132117,
+          "end": 132277,
+          "confidence": 0.84521484,
+          "speaker": "C"
+        },
+        {
+          "text": "vida.",
+          "start": 132277,
+          "end": 134857,
+          "confidence": 0.909,
+          "speaker": "C"
+        },
+        {
+          "text": "Não",
+          "start": 134857,
+          "end": 137857,
+          "confidence": 0.86865234,
+          "speaker": "C"
+        },
+        {
+          "text": "esqueça",
+          "start": 137977,
+          "end": 138337,
+          "confidence": 0.84887695,
+          "speaker": "C"
+        },
+        {
+          "text": "de",
+          "start": 138337,
+          "end": 138497,
+          "confidence": 0.8955078,
+          "speaker": "C"
+        },
+        {
+          "text": "visitar",
+          "start": 138497,
+          "end": 138857,
+          "confidence": 0.82836914,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 138857,
+          "end": 138957,
+          "confidence": 0.83203125,
+          "speaker": "C"
+        },
+        {
+          "text": "sua",
+          "start": 138957,
+          "end": 139057,
+          "confidence": 0.80029297,
+          "speaker": "C"
+        },
+        {
+          "text": "mãe.",
+          "start": 139057,
+          "end": 139477,
+          "confidence": 0.947,
+          "speaker": "C"
+        }
+      ]
+    }
+  ],
+  "confidence": 0.822461,
+  "audio_duration": 143,
+  "punctuate": true,
+  "format_text": true,
+  "dual_channel": false,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "speaker_labels": true,
+  "speaker_options": null,
+  "content_safety": false,
+  "iab_categories": true,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "success",
+    "results": [
+      {
+        "text": "Acha que eu prejudico você? Acho, tá me prejudicando. Essa é a última coisa que eu quero na vida. Eu sei que você não quer fazer isso, mas é exatamente o que tá fazendo. Não liga pro que as pessoas pensam. Não te incomoda que as pessoas fiquem fazendo piadinhas de você e eu vou estar incluído nisso. Acha que isso está certo? Você acha? É, você não vai acreditar. Mas você cabia aqui.",
+        "labels": [
+          {
+            "relevance": 0.7490235,
+            "label": "PopCulture>HumorAndSatire"
+          },
+          {
+            "relevance": 0.015692879,
+            "label": "EventsAndAttractions>ComedyEvents"
+          },
+          {
+            "relevance": 0.00046178696,
+            "label": "MusicAndAudio>Comedy(MusicAndAudio)"
+          },
+          {
+            "relevance": 0.0004357693,
+            "label": "Television>ComedyTV"
+          },
+          {
+            "relevance": 0.00033055933,
+            "label": "PopCulture>CelebrityScandal"
+          },
+          {
+            "relevance": 0.0002212134,
+            "label": "Hobbies&Interests>ContentProduction>FreelanceWriting"
+          },
+          {
+            "relevance": 0.00017856646,
+            "label": "Style&Fashion>BodyArt"
+          },
+          {
+            "relevance": 0.00017549706,
+            "label": "Technology&Computing>Computing>Internet>SocialNetworking"
+          },
+          {
+            "relevance": 0.00016448945,
+            "label": "NewsAndPolitics"
+          },
+          {
+            "relevance": 0.00016050096,
+            "label": "Sports>ExtremeSports>Paintball"
+          }
+        ],
+        "timestamp": {
+          "start": 8,
+          "end": 29048
+        },
+        "sentences_idx_end": 9,
+        "sentences_idx_start": 0
+      },
+      {
+        "text": "Eu segurava você e dizia para sua mãe, esse menino vai ser o melhor menino do mundo. Esse menino vai ser melhor do que qualquer um que conhecemos. E você cresceu bom, maravilhoso. Foi muito legal ver você crescer, foi um privilégio. Aí chegou a hora de você ser adulto e conquistar o mundo, e conquistou. Mas em algum ponto desse percurso, você mudou. Você deixou de ser você.",
+        "labels": [
+          {
+            "relevance": 0.80230695,
+            "label": "FamilyAndRelationships>Parenting"
+          },
+          {
+            "relevance": 0.75885314,
+            "label": "FamilyAndRelationships>Parenting>ParentingBabiesAndToddlers"
+          },
+          {
+            "relevance": 0.7038389,
+            "label": "FamilyAndRelationships>Parenting>ParentingChildrenAged4-11"
+          },
+          {
+            "relevance": 0.002895606,
+            "label": "Education>EarlyChildhoodEducation"
+          },
+          {
+            "relevance": 0.0020571288,
+            "label": "BooksAndLiterature>Children'sLiterature"
+          },
+          {
+            "relevance": 0.001806375,
+            "label": "FamilyAndRelationships>Parenting>ParentingTeens"
+          },
+          {
+            "relevance": 0.0013561079,
+            "label": "FamilyAndRelationships>Bereavement"
+          },
+          {
+            "relevance": 0.0009819766,
+            "label": "Movies>FamilyAndChildrenMovies"
+          },
+          {
+            "relevance": 0.00075865013,
+            "label": "Shopping>Children'sGamesAndToys"
+          },
+          {
+            "relevance": 0.0005741015,
+            "label": "FamilyAndRelationships>Parenting>DaycareAndPre-School"
+          }
+        ],
+        "timestamp": {
+          "start": 30029,
+          "end": 54249
+        },
+        "sentences_idx_start": 10,
+        "sentences_idx_end": 16
+      },
+      {
+        "text": "Agora deixa as pessoas botarem o dedo na sua cara e dizendo que você não é bom. E quando fica difícil, você procura alguma coisa pra culpar, como uma sombra. Eu vou dizer uma coisa que você já sabe. O mundo não é um grande arco-íris. É um lugar sujo, é um lugar cruel, que não quer saber o quanto você é durão. Vai botar você de joelhos e você vai ficar de joelhos para sempre se você deixar.",
+        "labels": [
+          {
+            "relevance": 0.008073798,
+            "label": "FamilyAndRelationships>Bereavement"
+          },
+          {
+            "relevance": 0.0059509757,
+            "label": "Religion&Spirituality>Atheism"
+          },
+          {
+            "relevance": 0.0027474836,
+            "label": "Religion&Spirituality>Agnosticism"
+          },
+          {
+            "relevance": 0.001151722,
+            "label": "Religion&Spirituality"
+          },
+          {
+            "relevance": 0.001108064,
+            "label": "FamilyAndRelationships>Parenting>AdoptionAndFostering"
+          },
+          {
+            "relevance": 0.00095592043,
+            "label": "HealthyLiving>Men'sHealth"
+          },
+          {
+            "relevance": 0.0009055893,
+            "label": "FamilyAndRelationships>Parenting"
+          },
+          {
+            "relevance": 0.00086278043,
+            "label": "FamilyAndRelationships"
+          },
+          {
+            "relevance": 0.00080852926,
+            "label": "MedicalHealth>DiseasesAndConditions>MentalHealth"
+          },
+          {
+            "relevance": 0.0006938871,
+            "label": "NewsAndPolitics>Politics>WarAndConflicts"
+          }
+        ],
+        "timestamp": {
+          "start": 54249,
+          "end": 78447
+        },
+        "sentences_idx_start": 17,
+        "sentences_idx_end": 22
+      },
+      {
+        "text": "Você, eu, ninguém vai bater tão duro como a vida. Mas não se trata de bater duro. Se trata de quanto você aguenta apanhar e seguir em frente. O quanto você é capaz de aguentar e continuar tentando. É assim que se consegue vencer. Agora, se você sabe o seu valor, então vá atrás do que você merece. Mas tem que ter disposição pra apanhar. E nada de apontar dedos, dizer que você não consegue por causa dele ou dela ou de quem seja. Só covardes fazem isso e você não é covarde.",
+        "labels": [
+          {
+            "relevance": 0.023889847,
+            "label": "FamilyAndRelationships>Bereavement"
+          },
+          {
+            "relevance": 0.002161462,
+            "label": "HealthyLiving>Men'sHealth"
+          },
+          {
+            "relevance": 0.0019158672,
+            "label": "Sports>Boxing"
+          },
+          {
+            "relevance": 0.0018206267,
+            "label": "MedicalHealth>DiseasesAndConditions>Injuries"
+          },
+          {
+            "relevance": 0.0012611655,
+            "label": "MedicalHealth>DiseasesAndConditions>MentalHealth"
+          },
+          {
+            "relevance": 0.0011271654,
+            "label": "PopCulture>CelebrityDeaths"
+          },
+          {
+            "relevance": 0.00077513355,
+            "label": "FamilyAndRelationships"
+          },
+          {
+            "relevance": 0.0006858285,
+            "label": "NewsAndPolitics>Crime"
+          },
+          {
+            "relevance": 0.00059605006,
+            "label": "Style&Fashion>PersonalCare>Shaving"
+          },
+          {
+            "relevance": 0.00047454273,
+            "label": "Pets>Cats"
+          }
+        ],
+        "timestamp": {
+          "start": 78447,
+          "end": 107650
+        },
+        "sentences_idx_start": 23,
+        "sentences_idx_end": 31
+      },
+      {
+        "text": "Você é melhor do que isso. Eu sempre vou amar você acima de tudo. Aconteça o que acontecer. Você é meu filho, é meu sangue. Você é a melhor coisa da minha vida. Mas se você não acreditar em você mesmo, nunca vai ter uma vida. Não esqueça de visitar a sua mãe.",
+        "labels": [
+          {
+            "relevance": 0.63688487,
+            "label": "FamilyAndRelationships>Bereavement"
+          },
+          {
+            "relevance": 0.008782944,
+            "label": "FamilyAndRelationships>Parenting"
+          },
+          {
+            "relevance": 0.0059163785,
+            "label": "FamilyAndRelationships"
+          },
+          {
+            "relevance": 0.0011544137,
+            "label": "FamilyAndRelationships>Parenting>ParentingChildrenAged4-11"
+          },
+          {
+            "relevance": 0.0011235783,
+            "label": "EventsAndAttractions>PersonalCelebrations&LifeEvents>Birth"
+          },
+          {
+            "relevance": 0.0007723891,
+            "label": "PopCulture>CelebrityDeaths"
+          },
+          {
+            "relevance": 0.00074314105,
+            "label": "FamilyAndRelationships>Parenting>ParentingBabiesAndToddlers"
+          },
+          {
+            "relevance": 0.00059704966,
+            "label": "HealthyLiving>Men'sHealth"
+          },
+          {
+            "relevance": 0.0005113432,
+            "label": "NewsAndPolitics>Politics>WarAndConflicts"
+          },
+          {
+            "relevance": 0.00039421115,
+            "label": "MedicalHealth>DiseasesAndConditions>Cancer"
+          }
+        ],
+        "timestamp": {
+          "start": 107650,
+          "end": 139477
+        },
+        "sentences_idx_start": 32,
+        "sentences_idx_end": 38
+      }
+    ],
+    "summary": {
+      "FamilyAndRelationships>Parenting": 1,
+      "Education>EarlyChildhoodEducation": 0.003668468,
+      "BooksAndLiterature>Children'sLiterature": 0.003116318,
+      "FamilyAndRelationships>Parenting>ParentingChildrenAged4-11": 0.8687546,
+      "FamilyAndRelationships>Parenting>ParentingTeens": 0.0030912552,
+      "Religion&Spirituality>Atheism": 0.007951074,
+      "MedicalHealth>DiseasesAndConditions>Injuries": 0.0025007694,
+      "Religion&Spirituality": 0.0021262288,
+      "FamilyAndRelationships>Parenting>AdoptionAndFostering": 0.0020903377,
+      "HealthyLiving>Men'sHealth": 0.0049371026,
+      "NewsAndPolitics>Politics>WarAndConflicts": 0.0020480843,
+      "MedicalHealth>DiseasesAndConditions>MentalHealth": 0.0027381228,
+      "PopCulture>HumorAndSatire": 0.922404,
+      "Sports>Boxing": 0.0025086822,
+      "Religion&Spirituality>Agnosticism": 0.0042552813,
+      "EventsAndAttractions>ComedyEvents": 0.0193736,
+      "FamilyAndRelationships>Bereavement": 0.8251631,
+      "FamilyAndRelationships>Parenting>ParentingBabiesAndToddlers": 0.93523216,
+      "PopCulture>CelebrityDeaths": 0.0027884555,
+      "FamilyAndRelationships": 0.009821145
+    }
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": 0.1,
+  "speech_model": "universal",
+  "chapters": null,
+  "disfluencies": false,
+  "entity_detection": true,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": [
+    {
+      "entity_type": "gender_sexuality",
+      "text": "menino",
+      "start": 33569,
+      "end": 33869
+    },
+    {
+      "entity_type": "gender_sexuality",
+      "text": "menino",
+      "start": 35269,
+      "end": 35549
+    }
+  ],
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1354902,
+  "token_id": 1365446
+}
