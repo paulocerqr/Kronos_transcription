@@ -19,10 +19,6 @@ const getApiBaseUrl = (): string => {
     return 'http://localhost:3001';
   }
   
-  // Em produção, usar a mesma origem (protocolo + domínio) do frontend
-  const protocol = window.location.protocol;
-  const hostname = window.location.hostname;
-  
   // Se você configurou uma variável de ambiente específica para a API
   if ((import.meta as any).env?.VITE_API_BASE_URL) {
     return (import.meta as any).env.VITE_API_BASE_URL;
@@ -30,7 +26,7 @@ const getApiBaseUrl = (): string => {
   
   // Para Traefik configurado com PathPrefix('/api')
   // A API está na mesma URL base mas com o path /api
-  return `${protocol}//${hostname}`;
+  return window.location.origin;
 };
 
 // Função para obter a URL base para WebSocket
@@ -42,9 +38,6 @@ const getWebSocketUrl = (): string => {
   }
   
   // Em produção com Traefik, usar a mesma URL base
-  const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-  const hostname = window.location.hostname;
-  
   // Se você configurou uma variável específica para WebSocket
   if ((import.meta as any).env?.VITE_WEBSOCKET_URL) {
     return (import.meta as any).env.VITE_WEBSOCKET_URL;
@@ -52,7 +45,7 @@ const getWebSocketUrl = (): string => {
   
   // Para Traefik configurado com PathPrefix('/api')
   // WebSocket deve usar a mesma URL base
-  return `${window.location.protocol}//${hostname}`;
+  return window.location.origin;
 };
 
 // Exportar a configuração

@@ -2,78 +2,70 @@ services:
   kronos-frontend:
     build:
       context: ./kronos-frontend
-      dockerfile: Dockerfile.dev
-    container_name: kronos-frontend-local
+      dockerfile: Dockerfile
+    container_name: kronos-frontend
     restart: unless-stopped
     ports:
-      - "5173:5173"
-    volumes:
-      - ./kronos-frontend:/app
-      - kronos-frontend-node-modules:/app/node_modules
+      - "${TAILSCALE_IP:-100.118.213.109}:${APP_PORT:-3001}:80"
     networks:
       - kronos-network
     depends_on:
-      - kronos-backend
+      kronos-backend:
+        condition: service_healthy
 
   kronos-backend:
     build:
       context: ./kronos-backend
-      dockerfile: Dockerfile.dev
-    container_name: kronos-backend-local
+      dockerfile: Dockerfile
+    container_name: kronos-backend
     restart: unless-stopped
     environment:
       POSTGRES_HOST: kronos-db
       POSTGRES_PORT: 5432
       API_PORT: 3001
-      NODE_ENV: development
+      NODE_ENV: production
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: ${POSTGRES_DB:-kronos}
-      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:5173}
+      FRONTEND_URL: http://${TAILSCALE_IP:-100.118.213.109}:${APP_PORT:-3001}
       ASSEMBLYAI_API_KEY: ${ASSEMBLYAI_API_KEY:-}
       QUEUE_TRANSCRIPTION_CONCURRENCY: ${QUEUE_TRANSCRIPTION_CONCURRENCY:-2}
       QUEUE_EXTRACTION_CONCURRENCY: ${QUEUE_EXTRACTION_CONCURRENCY:-1}
       QUEUE_PREPROCESSING_CONCURRENCY: ${QUEUE_PREPROCESSING_CONCURRENCY:-1}
-    ports:
-      - "3001:3001"
+    expose:
+      - "3001"
     volumes:
-      - ./kronos-backend:/app
-      - kronos-backend-node-modules:/app/node_modules
       - kronos-backend-uploads:/app/uploads
       - kronos-backend-logs:/app/logs
     networks:
       - kronos-network
     depends_on:
-      - kronos-db
+      kronos-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/health').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
 
   kronos-db:
     image: postgres:13-alpine
-    container_name: kronos-db-local
+    container_name: kronos-db
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: ${POSTGRES_DB:-kronos}
-    ports:
-      - "5432:5432"
     volumes:
       - kronos-db-data-local:/var/lib/postgresql/data
     networks:
       - kronos-network
-
-  pgadmin:
-    image: dpage/pgadmin4
-    container_name: kronos-pgadmin-local
-    restart: unless-stopped
-    environment:
-      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
-      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
-    ports:
-      - "5050:80"
-    networks:
-      - kronos-network
-    depends_on:
-      - kronos-db
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
 
 networks:
   kronos-network:
@@ -81,7 +73,5 @@ networks:
 
 volumes:
   kronos-db-data-local:
-  kronos-backend-node-modules:
   kronos-backend-uploads:
   kronos-backend-logs:
-  kronos-frontend-node-modules:
