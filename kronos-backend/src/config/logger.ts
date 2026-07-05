@@ -64,6 +64,9 @@ const logger = winston.createLogger({
     errorRotateTransport,
     combinedRotateTransport,
     httpRotateTransport,
+    new winston.transports.Console({
+      format: consoleFormat,
+    }),
   ],
   exceptionHandlers: [
     new DailyRotateFile({
@@ -84,15 +87,6 @@ const logger = winston.createLogger({
     }),
   ],
 });
-
-// Se não estiver em produção, também logar no console
-if (process.env.NODE_ENV !== 'production') {
-  logger.add(
-    new winston.transports.Console({
-      format: consoleFormat,
-    })
-  );
-}
 
 // Criar stream para Morgan (HTTP logger)
 export const morganStream = {

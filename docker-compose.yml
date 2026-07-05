@@ -42,12 +42,23 @@ services:
     depends_on:
       kronos-db:
         condition: service_healthy
+      kronos-volume-permissions:
+        condition: service_completed_successfully
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/health').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
       interval: 15s
       timeout: 5s
       retries: 10
       start_period: 30s
+
+  kronos-volume-permissions:
+    image: alpine:3.21
+    container_name: kronos-volume-permissions
+    command: ["sh", "-c", "chown -R 1000:1000 /app/uploads /app/logs"]
+    volumes:
+      - kronos-backend-uploads:/app/uploads
+      - kronos-backend-logs:/app/logs
+    restart: "no"
 
   kronos-db:
     image: postgres:13-alpine
